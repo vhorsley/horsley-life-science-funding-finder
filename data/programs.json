@@ -43,7 +43,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "acs-postdoctoral-fellowship",
@@ -66,7 +66,7 @@
   "nom": false,
   "unv": "Official page lists recurring 'June 1 and December 1' without a year",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "acs-professor-award",
@@ -111,7 +111,7 @@
   "nom": false,
   "unv": "Page meta description says $200,000/year; body says $215,000. Citizenship rules not stated on page.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "ada-postdoctoral-fellowship",
@@ -135,7 +135,7 @@
    "diabetes"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -161,7 +161,7 @@
    "diabetes"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -170,7 +170,7 @@
   "f": "AFAR / Glenn Foundation for Medical Research",
   "c": "Research grant",
   "s": "watch",
-  "dt": "2026 LOI deadline has passed; next cycle not posted",
+  "dt": "2026 cycle closed (LOI Feb 18, 2026); 2027 call not posted",
   "a": "$555,000 over 3 years (2 awards)",
   "e": "Full-time assistant professor or higher working on the basic biology of aging. Investigators new to aging research are welcome.",
   "u": "https://www.afar.org/funding-opportunities",
@@ -184,7 +184,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -207,7 +207,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "afar-sagol-geromic",
@@ -216,10 +216,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Letter of intent due Dec 15, 2026",
-  "a": "not listed (one award)",
+  "dt": "Letter of intent due Dec 15, 2026; full application (by invitation) late April 2027",
+  "a": "Up to $160,000 over 1-2 years (indirects up to 8%); one award expected",
   "e": "Independent junior faculty with their own research space working on aging-related -omics research.",
-  "u": "https://www.afar.org/funding-opportunities",
+  "u": "https://www.afar.org/grants/sagol-award",
   "fields": [
    "aging",
    "gen",
@@ -230,9 +230,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Award amount and detailed eligibility not shown on the page read.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "aha-career-development-award",
@@ -244,7 +243,7 @@
   "dt": "Proposals due Dec 1, 2026, 3 p.m. Central (ProposalCentral opened Oct 1); awards start Apr 1, 2027.",
   "a": "$77,000/yr including 10% indirects, 3 years ($231,000)",
   "e": "Faculty up to assistant professor within 6 years of first faculty appointment (postdocs may apply if appointed by start). Citizens, permanent residents and several visa types (e.g., H-1B, O-1). Must be an AHA Professional Member; K99/R00 and R01 holders not eligible. Cardiovascular and brain health research.",
-  "u": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award",
+  "u": "https://professional.heart.org/en/research-programs/application-information/career-development-award",
   "fields": [
    "cardio",
    "neuro"
@@ -256,9 +255,8 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "unv": "AHA program web page failed to load; details taken from AHA's own 2027 CDA RFP PDF on professional.heart.org.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "aha-postdoctoral-fellowship",
@@ -334,7 +332,7 @@
    "alzheimers"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "amgen-scholars-us",
@@ -384,7 +382,7 @@
   ],
   "unv": "Fellowship-specific amount not listed",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "anrf-research-grant",
@@ -411,7 +409,7 @@
    "arthritis"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "arpa-h-mission-office-iso",
@@ -466,10 +464,10 @@
   "f": "Blood Cancer United (formerly The Leukemia & Lymphoma Society)",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Annual cycle; last cycle had eligibility Oct 17, LOI Nov 1, full application Nov 15, 2025",
+  "dt": "2026-27 cycle closed (eligibility Oct 15, LOI Nov 1, full application Nov 15, 2026); next cycle expected fall 2027",
   "a": "Up to $70,000/yr for 3 years (min. $65,000/yr salary) plus up to $3,600/yr childcare",
   "e": "Postdocs with 3 years or less of postdoctoral training at award start. Research must be directly relevant to blood cancers.",
-  "u": "https://bloodcancerunited.org/research/grants/career-development-program-cdp",
+  "u": "https://bloodcancerunited.org/research/career-development-program-cdp-0",
   "fields": [
    "cancer"
   ],
@@ -481,9 +479,8 @@
   "t": [
    "blood-cancer"
   ],
-  "unv": "2026-2027 cycle dates not posted on official page as of Nov 5, 2026; usual timing (Oct-Nov) may already have passed",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -492,10 +489,10 @@
   "f": "Blood Cancer United (formerly The Leukemia & Lymphoma Society)",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Annual cycle; last cycle had eligibility Oct 17, LOI Nov 1, full application Nov 15, 2025",
+  "dt": "2026-27 cycle closed (eligibility Oct 15, LOI Nov 1, full application Nov 15, 2026); next cycle expected fall 2027",
   "a": "Up to $75,000/yr for 2-3 years (min. $70,000/yr salary) plus up to $3,600/yr childcare",
   "e": "Postdocs or instructors with 3-5 years of postdoctoral training at award start, still in a mentored blood cancer research position.",
-  "u": "https://bloodcancerunited.org/research/grants/career-development-program-cdp",
+  "u": "https://bloodcancerunited.org/research/career-development-program-cdp-0",
   "fields": [
    "cancer"
   ],
@@ -507,10 +504,36 @@
   "t": [
    "blood-cancer"
   ],
-  "unv": "2026-2027 cycle dates not posted on official page as of Nov 5, 2026",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
+ },
+ {
+  "id": "bd2-discovery-research-grants",
+  "n": "BD² Discovery Research Grants (Cycle 5)",
+  "f": "Breakthrough Discoveries for thriving with Bipolar Disorder (BD²)",
+  "c": "Research grant",
+  "s": "open",
+  "d": "2026-11-20",
+  "dt": "2-page letter of intent due Nov 20, 2026, 11:59 pm PT; full-proposal invitations Dec 18, 2026; invited full proposals due Feb 19, 2027",
+  "a": "Up to $1.25M per year for 4 years (up to $5M per team, indirects included and capped at 15%)",
+  "e": "Teams of 3-5 PIs with independent faculty posts at non-profit academic or research institutions worldwide; at least one early-career PI and at least two disciplines. Projects must test a hypothesis about a biological mechanism that causes a feature of bipolar disorder; observational and treatment-efficacy studies are not the focus. Open-science requirements apply.",
+  "u": "https://www.bipolardiscoveries.org/funding/rfa-opportunities/",
+  "fields": [
+   "neuro",
+   "gen"
+  ],
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "us": false,
+  "nom": false,
+  "t": [
+   "mental-health"
+  ],
+  "added": "2026-11-16",
+  "checked": "2026-11-16"
  },
  {
   "id": "beckman-postdoctoral-fellows",
@@ -585,7 +608,7 @@
   "us": false,
   "nom": true,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "breakthrough-t1d-advanced-postdoc",
@@ -774,7 +797,7 @@
   ],
   "unv": "Award size and detailed eligibility are in the call document, which was not reviewed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "bt1d-project-concepts",
@@ -876,7 +899,7 @@
    "lupus"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -900,7 +923,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -909,7 +932,7 @@
   "f": "U.S. Department of Defense, CDMRP",
   "c": "Research grant",
   "s": "watch",
-  "dt": "FY26 cycle closed (e.g., Discovery Award pre-application Jul 16, full Jul 30, 2026). No FY27 announcement posted as of Oct 28, 2026; expect pre-announcements in spring-summer 2027 if funded.",
+  "dt": "FY26 cycle closed; CDMRP lists no FY27 opportunities as of Nov 13, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -927,7 +950,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1010,7 +1033,7 @@
    "cf"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "cff-ptac-research-grants",
@@ -1038,7 +1061,7 @@
    "cf"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "cff-research-grants",
@@ -1066,7 +1089,7 @@
    "cf"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "churchill-scholarship",
@@ -1135,7 +1158,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "czbiohub-ny-investigator",
@@ -1158,7 +1181,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1184,7 +1207,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1215,7 +1238,7 @@
   },
   "unv": "Whether Yale is on the invited-institution list was not checked; the page's eligibility cut-off date (July 1, 2023) may not be updated for the 2027 deadline.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "damon-runyon-fellowship",
@@ -1261,7 +1284,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "damon-runyon-rachleff-innovation",
@@ -1284,7 +1307,7 @@
   "nom": false,
   "unv": "2027 deadline not posted.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1311,34 +1334,6 @@
   "added": "2026-11-05",
   "checked": "2026-11-05",
   "d": null
- },
- {
-  "id": "df-bms-psoriasis",
-  "n": "Bristol Myers Squibb Psoriasis Research Award",
-  "f": "Dermatology Foundation",
-  "c": "Research grant",
-  "s": "open",
-  "d": "2026-12-01",
-  "dt": "Applications due Dec 1, 2026 via the mid-career portal",
-  "a": "not listed",
-  "e": "Psoriasis research award run through the Dermatology Foundation's mid-career program, in a US dermatology department.",
-  "u": "https://dermatologyfoundation.org/rap/",
-  "fields": [
-   "derm",
-   "imm"
-  ],
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "us": false,
-  "nom": false,
-  "t": [
-   "psoriasis"
-  ],
-  "unv": "Only the deadline was confirmed on the program overview page; eligibility and amount not reviewed.",
-  "added": "2026-11-05",
-  "checked": "2026-11-05"
  },
  {
   "id": "df-career-development-awards",
@@ -1394,10 +1389,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-01",
-  "dt": "Applications due Dec 1, 2026",
+  "dt": "Applications due Dec 1, 2026; renewals Jan 1, 2027",
   "a": "not listed",
   "e": "Mid-career award for pediatric dermatology research in a US dermatology department.",
-  "u": "https://dermatologyfoundation.org/rap/",
+  "u": "https://dermatologyfoundation.org/rap/df-pedra-pediatric-dermatology-mid-career-research-award/",
   "fields": [
    "derm"
   ],
@@ -1407,9 +1402,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Only the deadline was confirmed on the program overview page; detailed eligibility not reviewed.",
+  "unv": "Award amount not shown on the program page.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "df-type2-inflammation-midcareer",
@@ -1436,7 +1431,7 @@
    "psoriasis"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "doe-csgf",
@@ -1459,7 +1454,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "embo-postdoctoral-fellowship",
@@ -1529,7 +1524,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "gates-grand-challenges",
@@ -1576,7 +1571,7 @@
   "nom": false,
   "unv": "2027 LOI date not yet posted",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1608,7 +1603,7 @@
   "f": "Genetics Society of America",
   "c": "Training & travel",
   "s": "watch",
-  "dt": "Given twice a year (spring and fall rounds); next deadline not confirmed",
+  "dt": "Two rounds a year; most recent deadline Sep 18, 2026; spring 2027 deadline not posted",
   "a": "About $1,000 (2023 call)",
   "e": "For grad student and postdoc GSA members, to attend conferences, lab courses, or career workshops.",
   "u": "https://genetics-gsa.org/awards/delill-nasser-award-for-professional-development/",
@@ -1623,7 +1618,7 @@
   "nom": false,
   "unv": "Official GSA award page could not be fetched; amount from a 2023 call notice.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -1782,7 +1777,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2026-12-17",
-  "dt": "Applications open Nov 10, 2026 and close Dec 17, 2026",
+  "dt": "Applications open Nov 10, 2026 and close Dec 17, 2026, 5 PM ET; program runs Jun 14-Aug 12, 2027",
   "a": "not listed",
   "e": "New HHMI competition for rising undergraduate juniors and seniors.",
   "u": "https://www.hhmi.org/programs/cech-fellows",
@@ -1794,9 +1789,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Dates come from HHMI's press release on EurekAlert; HHMI program page URL and eligibility details not fetched.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "hhmi-gilliam-fellows",
@@ -1827,7 +1821,7 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET",
+  "dt": "2028 competition (now combined with the Hrabowski Scholars); opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET. Runs every other year",
   "a": "Postdoc salary plus yearly expense funds for up to 2 years; faculty-phase support as Freeman Hrabowski Scholars (dollar amount not listed on page)",
   "e": "PhD/MD with no more than 7 years of postdoctoral experience as of Dec 15, 2026, in basic biological or biomedical science at an HHMI-eligible institution. Must plan to start a tenure-track job by May 1, 2030. Must be authorized to work in the US (no citizenship requirement).",
   "u": "https://www.hhmi.org/hgf-mpd",
@@ -1840,7 +1834,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "hope-funds-postdoc",
@@ -1869,11 +1863,12 @@
   "n": "ISSCR Annual Meeting Travel Awards",
   "f": "International Society for Stem Cell Research",
   "c": "Training & travel",
-  "s": "watch",
-  "dt": "ISSCR 2027 (San Francisco, Jun 15-18, 2027) abstract submission not yet open; travel award consideration is tied to the abstract deadline",
+  "s": "open",
+  "d": "2027-01-27",
+  "dt": "Submit an abstract to ISSCR 2027 (San Francisco, Jun 15-18) by Jan 27, 2027 and opt in; student and postdoc members only",
   "a": "not listed",
   "e": "For students and postdocs who submit an abstract to the ISSCR Annual Meeting and opt in to be considered. Can cover travel, lodging, or dependent care.",
-  "u": "https://isscr.org/travel-award-fund",
+  "u": "https://www.isscr2027.org/abstracts",
   "fields": [
    "stem"
   ],
@@ -1884,8 +1879,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "jane-coffin-childs-fellowship",
@@ -2004,7 +1998,7 @@
   "us": false,
   "nom": true,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "keystone-symposia-scholarships",
@@ -2012,8 +2006,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Each meeting has its own deadline, e.g. Nov 12, 2026 (Tumor and Host Metabolism), Nov 17 (Cardiometabolism; Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meetings)",
+  "d": "2026-11-17",
+  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Nov 17, 2026 (Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
   "a": "Up to $1,500 (reimbursed)",
   "e": "For grad students and postdocs within 8 years of a PhD/MD/DVM who attend in person and present a poster. Requires a paid abstract and a mentor letter. One award per meeting year.",
   "u": "https://www.keystonesymposia.org/financial-aid/scholarships",
@@ -2027,7 +2021,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "keystone-ur-trainee-scholarships",
@@ -2035,8 +2029,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Each meeting has its own deadline (same scholarship deadlines as above, e.g. Nov 12, Nov 17, Dec 8, Dec 17, 2026)",
+  "d": "2026-11-17",
+  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Nov 17, Nov 18, Dec 8, Dec 17, 2026; Feb 23, 2027)",
   "a": "Up to $1,200 (reimbursed)",
   "e": "For grad students and postdocs (within 8 years of degree) from underrepresented groups, with disabilities, or from disadvantaged backgrounds. Must present a poster in person. US citizens or permanent residents.",
   "u": "https://keystonesymposia.org/financial-aid/URTS",
@@ -2049,20 +2043,20 @@
   ],
   "us": true,
   "nom": false,
-  "unv": "Assumes each meeting's listed scholarship deadline also applies to UR Trainee Scholarships; the UR page itself lists no dates.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "klingenstein-simons-neuroscience",
   "n": "Klingenstein-Simons Fellowship Awards in Neuroscience",
   "f": "Esther A. and Joseph Klingenstein Fund and Simons Foundation",
   "c": "Career award",
-  "s": "watch",
-  "dt": "Recurs annually around Feb 1 (per university listings); 2027 date not confirmed on the funder page",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "Application due Feb 1, 2027, 11:59 pm ET (portal opens Sep 15 each year)",
   "a": "Historically $75,000 per year for 3 years",
   "e": "Early-career tenure-track investigators in basic or clinical neuroscience relevant to neurological and psychiatric disorders, typically within a few years of finishing training.",
-  "u": "https://klingenstein.org/esther-a-joseph-klingenstein-fund/neuroscience/applying/",
+  "u": "https://klingenstein.org/funding-opportunities/",
   "fields": [
    "neuro"
   ],
@@ -2071,10 +2065,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Funder page could not be retrieved; Feb 1 date and award amount come from university listings and an older Simons Foundation notice. Nomination rules not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "knight-hennessy-scholars",
@@ -2120,7 +2112,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "lra-global-team-science",
@@ -2145,7 +2137,7 @@
    "lupus"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -2173,7 +2165,7 @@
   ],
   "unv": "Page labels the deadline as '2027 deadline has passed', which may be a labeling error; next date not posted.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -2181,11 +2173,12 @@
   "n": "Lupus Insight Prize",
   "f": "Lupus Research Alliance",
   "c": "Prize",
-  "s": "watch",
-  "dt": "2027 request for nominations is posted; nomination deadline not confirmed",
-  "a": "not listed",
+  "s": "open",
+  "d": "2027-01-04",
+  "dt": "Nominations due Jan 4, 2027, 5 pm ET",
+  "a": "$100,000",
   "e": "Nominated prize for an investigator with a new research insight relevant to lupus.",
-  "u": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
+  "u": "https://www.lupusresearch.org/wp-content/uploads/2026/06/2027-LIP-RFN.pdf",
   "fields": [
    "fib",
    "imm"
@@ -2199,10 +2192,8 @@
   "t": [
    "lupus"
   ],
-  "unv": "Nomination deadline is in the 2027 nominations document, which was not reviewed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "lra-rrf-empowering-lupus-investigator",
@@ -2210,7 +2201,7 @@
   "f": "Lupus Research Alliance and Rheumatology Research Foundation",
   "c": "Career award",
   "s": "watch",
-  "dt": "Deadline set by Rheumatology Research Foundation; not posted on LRA page",
+  "dt": "FY2028 cycle closed (LOI Jul 1, application Aug 3, 2026, through the Rheumatology Research Foundation); next cycle not posted",
   "a": "Up to $500,000 over 4 years (3 guaranteed)",
   "e": "Early-career lupus investigators transitioning from postdoctoral training to independence.",
   "u": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
@@ -2230,7 +2221,7 @@
   ],
   "unv": "Rheumatology Research Foundation page could not be retrieved; deadline and full eligibility not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -2336,7 +2327,7 @@
    "pancreatic"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "mallinckrodt-foundation-grant",
@@ -2390,7 +2381,7 @@
    "pregnancy"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -2747,7 +2738,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-f31-parent",
@@ -2791,7 +2782,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-f99-k00-parent",
@@ -2812,9 +2803,8 @@
   ],
   "us": true,
   "nom": false,
-  "unv": "Due dates read from a copy of the full NOFO PDF; simpler.grants.gov confirms the opportunity and the Apr 2029 close date. Institute participation not checked.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-graduate-partnerships-program",
@@ -2844,8 +2834,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, Jun 12, Oct 12 (next new Feb 12, 2027). Parent NOFOs PA-24-175/176 expire May 8, 2027.",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-175/176 expire May 8, 2027.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Mentored research-doctorate scientists (often junior faculty or senior postdocs) building independence; only some institutes participate, each with its own rules.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -2859,9 +2849,8 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "unv": "Citizenship/PR requirement is the usual K rule but was not re-read on the NOFO this session.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-k08-k23-parent",
@@ -2869,8 +2858,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, Jun 12, Oct 12 (next new Feb 12, 2027). Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027.",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027. At least 75% effort required.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Clinician-scientists with a clinical doctorate (MD, DO, DDS, etc.): K08 covers lab/translational research, K23 patient-oriented research. Requires a mentor and protected research effort.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -2885,9 +2874,8 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "unv": "Citizenship/PR requirement and effort level are standard K rules, not re-read on the NOFOs this session.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-k99-r00",
@@ -2895,8 +2883,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, 2027 (last new date under PA-24-193/PA-24-194, which expire May 2027; a reissue is expected).",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027 (last cycle before PA-24-193/PA-24-194 expire May 8, 2027). NCI uses its own K99 (PAR-25-135).",
   "a": "K99 up to 2 years mentored; R00 up to 3 years at up to $249,000 total costs/yr",
   "e": "Postdocs with no more than 4 years of postdoctoral experience at the due date; no citizenship requirement. NCI left the parent K99 in 2025 and runs its own version. NIH gave temporary eligibility extensions after the 2025 funding lapse (NOT-OD-26-021).",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html",
@@ -2910,7 +2898,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-loan-repayment",
@@ -2935,7 +2923,7 @@
   "nom": false,
   "unv": "Citizenship/PR rule and debt threshold not shown on the announcement; US-only flag is the long-standing LRP rule.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-postbac-irta",
@@ -2989,8 +2977,8 @@
   "f": "National Institutes of Health",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). Parent NOFO PA-25-302 expires Jan 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions Mar 16, Jul 16, Nov 16. Parent NOFO PA-25-302 expires Jan 8, 2028. Up to $50K direct per year for 2 years.",
   "a": "Up to 2 years; small budget set in NOFO",
   "e": "Small pilot, secondary-data, or methods projects. Only some NIH institutes participate (e.g., NCI joined in 2026), so check the participating-IC list. NIH caps each PI at six counted applications per calendar year (NOT-OD-25-132); continuous submission ended Aug 2026 and late submissions are limited to 2 weeks with PI-related reasons (NOT-OD-26-064).",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -3003,9 +2991,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Budget cap (traditionally $50K direct/yr) not re-checked this session.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-r21-parent",
@@ -3013,8 +3000,8 @@
   "f": "National Institutes of Health",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions/renewals Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). Parent NOFOs PA-25-304 (CT not allowed) and PA-25-306 (CT required) expire Jan 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions Mar 16, Jul 16, Nov 16. Parent NOFOs PA-25-304 (CT not allowed) and PA-25-306 (CT required) expire Jan 8, 2028. Up to $275K direct over 2 years, max $200K in any year.",
   "a": "Up to 2 years; combined direct-cost cap set in NOFO",
   "e": "Early-stage, high-risk exploratory projects; preliminary data not required. Not all NIH institutes accept parent R21s. NIH caps each PI at six counted applications per calendar year (NOT-OD-25-132); continuous submission ended Aug 2026 and late submissions are limited to 2 weeks with PI-related reasons (NOT-OD-26-064).",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -3027,9 +3014,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Direct-cost cap (traditionally $275K over 2 years) not re-checked on the NOFO this session.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-sbir-sttr",
@@ -3054,9 +3040,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Award caps and the reported HHS limit of 9 submissions per company per year come from secondary sources, not the NOFO.",
+  "unv": "Award caps in PA-27-100 vary by institute and are typical rather than hard limits; the reported limit of 9 submissions per company per year is not in the NOFO.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "nih-summer-internship-program",
@@ -3162,8 +3148,8 @@
   "f": "National Institutes of Health (NIMH; ORWH may co-fund)",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions/revisions Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). 5 PM local time. NOFO expires Jan 8, 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions/revisions Mar 16, Jul 16, Nov 16. 5 PM local time. NOFO expires Jan 8, 2028.",
   "a": "Up to $275,000 direct costs over 2 years, no more than $200,000 in any year",
   "e": "Exploratory, higher-risk projects on mood disruption and psychosis during the menopause transition; suits work with little preliminary data or using existing datasets. Participants' menopause-transition status must be verified. Clinical trials optional; no renewals. Any PI with the needed skills; foreign organizations eligible. Companion R01 is PAR-25-281.",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-282.html",
@@ -3182,7 +3168,7 @@
    "menopause"
   ],
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-11-16"
  },
  {
   "id": "npf-discovery-grants",
@@ -3210,7 +3196,7 @@
    "psoriasis"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "npf-milestones-to-a-cure",
@@ -3413,7 +3399,7 @@
   "f": "David and Lucile Packard Foundation",
   "c": "Career award",
   "s": "watch",
-  "dt": "Next cycle expected to start around Jan 2027 (2026 cycle: nominations due Mar 15, 2026; materials due Apr 20, 2026)",
+  "dt": "2027 guidelines expected around mid-Dec 2026; the usual cycle has institutional nominations due Mar 15 and materials Apr 20",
   "a": "$875,000 over 5 years",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
@@ -3432,7 +3418,7 @@
   },
   "unv": "2027 dates not posted; whether Yale is invited in 2027 not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -3459,7 +3445,7 @@
    "prostate"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -3505,7 +3491,7 @@
   "us": false,
   "nom": true,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "pew-biomedical-scholars",
@@ -3866,7 +3852,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "simons-plant-biology-postdoc",
@@ -3894,7 +3880,7 @@
    "plant"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "sloan-research-fellowships",
@@ -3967,7 +3953,7 @@
    "scleroderma"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -3996,7 +3982,7 @@
   ],
   "unv": "2027 deadline not posted.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4023,7 +4009,7 @@
    "scleroderma"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4079,7 +4065,7 @@
    "u": "https://research-support.yale.edu/office-of-sponsored-projects/funding/limited-submissions"
   },
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "vilcek-creative-promise",
@@ -4100,7 +4086,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4108,8 +4094,8 @@
   "n": "Wellcome Discovery Awards",
   "f": "Wellcome",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "Current round opened Sep 2026 with a November 2026 cutoff; exact date not confirmed",
+  "s": "rolling",
+  "dt": "No fixed deadline: apply any time; next shortlisting Mar 9-11, 2027, decisions around Jul 2027",
   "a": "Average about £3.5M, up to 8 years",
   "e": "Lead organisation must be in the UK or an eligible low- or middle-income country in Africa or South or South-East Asia, so a US-based PI cannot lead. US-based researchers can join as co-applicants.",
   "u": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
@@ -4122,14 +4108,13 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Page says both 'no deadlines' and 'deadline November 2026'; exact date not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
   "id": "wellcome-leap-ampt",
-  "n": "Wellcome Leap AMPt (Autoimmunity in Menopause and Postpartum Transitions)",
+  "n": "Wellcome Leap AMPt (Autoimmune in Menopause and Pregnancy Transitions)",
   "f": "Wellcome Leap",
   "c": "Research grant",
   "s": "open",
@@ -4137,7 +4122,7 @@
   "dt": "Abstract portal opens Nov 25, 2026; 7-page abstracts due Dec 2, 2026, 11:59 p.m. ET. Invited 25-page full proposals due Jan 21, 2027; decisions Feb 20, 2027.",
   "a": "$50M program over 3 years (co-funded by Pivotal); per-award size not listed",
   "e": "Open to universities, companies, and government or nonprofit labs in any country; awardees must sign Wellcome Leap's MARFA/CORFA. Focus on autoimmune flares and onset (RA, MS, lupus) around postpartum and menopause: immune-endocrine modeling, blood biomarkers for prediction, and timed interventions.",
-  "u": "https://wellcomeleap.org/program/ampt/",
+  "u": "https://wellcomeleap.org/programs/ampt/",
   "fields": [
    "imm",
    "fib",
@@ -4156,7 +4141,7 @@
    "pregnancy"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "whitehall-research-grants",
@@ -4203,7 +4188,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4370,7 +4355,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-deans-research-fellowship",
@@ -4391,7 +4376,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4418,7 +4403,7 @@
    "diabetes"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-first-year-summer-research",
@@ -4439,7 +4424,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  },
  {
@@ -4474,7 +4459,7 @@
   "c": "Pilot / seed",
   "s": "watch",
   "d": null,
-  "dt": "Letter of intent was due Oct 2, 2026; full application by Nov 6, 2026, 5 PM; revised application Jan 18, 2027; funding Jun 1, 2027",
+  "dt": "2026 cycle closed (LOI Oct 2, full application by invitation Nov 6, 2026; revisions Jan 18, 2027; funding Jun 1, 2027). Next cycle not posted",
   "a": "$40,000 direct costs per project",
   "e": "For new investigators bringing new approaches to liver biology, investigators from other fields entering liver research, or established investigators without independent R01 support. Final-year fellows with 2+ years of research, a mentor letter, and a commitment to stay at Yale may apply.",
   "u": "https://medicine.yale.edu/internal-medicine/livercenter/pilot-feasibility-grants/application-information/",
@@ -4493,9 +4478,8 @@
   "t": [
    "liver"
   ],
-  "unv": "Page does not say whether a full application can be filed without the Oct 2 letter of intent",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-md-short-term-research",
@@ -4623,8 +4607,9 @@
   "n": "Yale Planetary Solutions Grant Program",
   "f": "Yale Planetary Solutions",
   "c": "Pilot / seed",
-  "s": "watch",
-  "dt": "The 2026-27 cycle is closed (last info sessions Dec 2025). The 2027-28 call is not yet posted",
+  "s": "open",
+  "d": "2027-01-29",
+  "dt": "2027-28 cycle: applications open Nov 30, 2026; proposals due Jan 29, 2027",
   "a": "Initiation up to $25,000; Exploration up to $100,000; Constellation up to $250,000",
   "e": "For interdisciplinary Yale teams working on climate change, biodiversity and ecosystems, and communities. Health links are possible (e.g. climate and pregnancy outcomes). Best fit for ecology and environmental health.",
   "u": "https://planetarysolutions.yale.edu/programs/yps-grant-program",
@@ -4637,10 +4622,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "PI eligibility is in the FAQ, which was not reviewed",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-postdoc-travel-fund",
@@ -4729,7 +4712,7 @@
   "c": "Pilot / seed",
   "s": "open",
   "d": "2026-12-02",
-  "dt": "2026-27 cycle: letter of intent due Dec 2, 2026, 5 pm ET; invited full applications due Mar 1, 2027. Awards made for 2027.",
+  "dt": "LOI due Dec 2, 2026, 5 pm ET; invitations by Jan 15, 2027; invited full applications due Mar 1, 2027; projects start Jul 1, 2027",
   "a": "Up to $50,000 (general); up to $70,000 (Naratil Pioneer Award; Women's Health and Cancer Research Award with Yale Cancer Center)",
   "e": "Funds basic, translational, and clinical research on women's health or sex differences. Applicants must be members of the WHRY Collaborative.",
   "u": "https://medicine.yale.edu/whr/science/pilot-funding",
@@ -4745,7 +4728,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-wu-tsai-postdoc-fellowship",
@@ -4799,11 +4782,12 @@
   "n": "YCCI Interdisciplinary Postdoctoral Training Program in Translational Research",
   "f": "Yale Center for Clinical Investigation",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Last cycle's application was due Jan 16, 2026; 2027 call not yet posted",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "2027 call: application due Jan 15, 2027, 5 pm",
   "a": "1–2 years of support; amount not listed",
   "e": "For Yale postdocs in Medicine, Nursing, Public Health, Engineering, or related graduate departments training in translational research.",
-  "u": "https://medicine.yale.edu/myysm/news-article/2026-ycci-funding-opportunities-open-for-applications/",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans"
   ],
@@ -4812,21 +4796,20 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Funding may depend on CTSA renewal",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-ycci-predoc-translational",
   "n": "YCCI Interdisciplinary Predoctoral Training Program in Translational Research",
   "f": "Yale Center for Clinical Investigation",
   "c": "Graduate fellowship",
-  "s": "watch",
-  "dt": "Last cycle's application was due Mar 6, 2026; 2027 call not yet posted",
+  "s": "open",
+  "d": "2027-03-05",
+  "dt": "2027 call: application due Mar 5, 2027, 5 pm",
   "a": "not listed",
   "e": "For Yale predoctoral students in Medicine, Nursing, Public Health, Engineering, and related departments training in clinical and translational research on human health.",
-  "u": "https://medicine.yale.edu/myysm/news-article/2026-ycci-funding-opportunities-open-for-applications/",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans"
   ],
@@ -4835,21 +4818,20 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Funding may depend on CTSA renewal",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-ycci-scholar-ypsd",
   "n": "YCCI Scholar Awards and Yale Physician-Scientist Development Awards",
   "f": "Yale Center for Clinical Investigation",
   "c": "Career award",
-  "s": "watch",
-  "dt": "Last cycle: letter of intent Jan 9, 2026 and application Feb 13, 2026. The 2027 call had not been posted as of Nov 5, 2026",
+  "s": "open",
+  "d": "2027-01-08",
+  "dt": "2027 call: letter of intent due Jan 8, 2027, 5 pm; full application Feb 12, 2027",
   "a": "Up to 75% salary (capped at $130,000/yr with fringe) plus up to $25,000/yr research support, for 2 years",
   "e": "For junior faculty doing basic to community-based research on human health. Applicants must be nominated or endorsed by a chair, section chief, or center director. Holders of active career development awards can get research support only.",
-  "u": "https://medicine.yale.edu/center-clinical-investigation/workforce-development-education/faculty/junior-faculty-scholars",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans",
    "all"
@@ -4860,10 +4842,9 @@
   "us": false,
   "nom": true,
   "cd": true,
-  "unv": "YCCI awards may depend on renewal of Yale's NCATS CTSA; the salary cap is $120,000 on the program page and $130,000 in the 2026 call",
+  "unv": "The 2027 call lists a $130,000 salary cap (program page still says $120,000) and an earliest start of \"July 1, 2026\", likely meaning 2027.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-11-16"
  },
  {
   "id": "yale-ycrc-hpc-pi-group-account",
@@ -4922,7 +4903,7 @@
   "f": "Yale Institute for Global Health",
   "c": "Pilot / seed",
   "s": "watch",
-  "dt": "Reviewed in cycles (most recent Spring 2026); next deadline not posted",
+  "dt": "Two review cycles a year (fall and spring); next deadline not posted",
   "a": "Up to $10,000",
   "e": "For Yale faculty who are YIGH affiliates, to start and prepare global health projects. One application per cycle. Salary effort is discouraged.",
   "u": "https://medicine.yale.edu/yigh/faculty-support-initiative/funding-and-awards/spark-awards",
@@ -4940,7 +4921,7 @@
    "global-health"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "d": null
  }
 ]

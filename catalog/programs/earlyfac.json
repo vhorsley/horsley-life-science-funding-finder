@@ -149,7 +149,7 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "Next cycle expected to start around Jan 2027 (2026 cycle: nominations due Mar 15, 2026; materials due Apr 20, 2026)",
+  "dt": "2027 guidelines expected around mid-Dec 2026; the usual cycle has institutional nominations due Mar 15 and materials Apr 20",
   "a": "$875,000 over 5 years",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
@@ -167,7 +167,7 @@
    "u": "https://research-support.yale.edu/office-of-sponsored-projects/funding/limited-submissions"
   },
   "unv": "2027 dates not posted; whether Yale is invited in 2027 not confirmed.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -191,7 +191,7 @@
   "us": false,
   "nom": false,
   "unv": "2027 deadline not posted.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -221,7 +221,7 @@
    "u": "https://medicine.yale.edu/cancer/research/funding-opportunities/"
   },
   "unv": "Whether Yale is on the invited-institution list was not checked; the page's eligibility cut-off date (July 1, 2023) may not be updated for the 2027 deadline.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -280,12 +280,12 @@
   "n": "Klingenstein-Simons Fellowship Awards in Neuroscience",
   "f": "Esther A. and Joseph Klingenstein Fund and Simons Foundation",
   "c": "Career award",
-  "s": "watch",
-  "d": null,
-  "dt": "Recurs annually around Feb 1 (per university listings); 2027 date not confirmed on the funder page",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "Application due Feb 1, 2027, 11:59 pm ET (portal opens Sep 15 each year)",
   "a": "Historically $75,000 per year for 3 years",
   "e": "Early-career tenure-track investigators in basic or clinical neuroscience relevant to neurological and psychiatric disorders, typically within a few years of finishing training.",
-  "u": "https://klingenstein.org/esther-a-joseph-klingenstein-fund/neuroscience/applying/",
+  "u": "https://klingenstein.org/funding-opportunities/",
   "fields": [
    "neuro"
   ],
@@ -294,8 +294,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Funder page could not be retrieved; Feb 1 date and award amount come from university listings and an older Simons Foundation notice. Nomination rules not confirmed.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -374,7 +373,7 @@
    "t": "Yale must choose its single nominee through its internal limited-submission process; the internal date for this cycle was not found publicly and has likely passed.",
    "u": "https://research-support.yale.edu/office-of-sponsored-projects/funding/limited-submissions"
   },
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -477,7 +476,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -487,10 +486,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Letter of intent due Dec 15, 2026",
-  "a": "not listed (one award)",
+  "dt": "Letter of intent due Dec 15, 2026; full application (by invitation) late April 2027",
+  "a": "Up to $160,000 over 1-2 years (indirects up to 8%); one award expected",
   "e": "Independent junior faculty with their own research space working on aging-related -omics research.",
-  "u": "https://www.afar.org/funding-opportunities",
+  "u": "https://www.afar.org/grants/sagol-award",
   "fields": [
    "aging",
    "gen",
@@ -501,8 +500,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Award amount and detailed eligibility not shown on the page read.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -525,7 +523,7 @@
   "us": false,
   "nom": false,
   "unv": "Page meta description says $200,000/year; body says $215,000. Citizenship rules not stated on page.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -554,7 +552,7 @@
   "us": false,
   "nom": false,
   "unv": "2027 deadline not posted.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -582,7 +580,7 @@
   "us": false,
   "nom": false,
   "unv": "Page labels the deadline as '2027 deadline has passed', which may be a labeling error; next date not posted.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -592,7 +590,7 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "Deadline set by Rheumatology Research Foundation; not posted on LRA page",
+  "dt": "FY2028 cycle closed (LOI Jul 1, application Aug 3, 2026, through the Rheumatology Research Foundation); next cycle not posted",
   "a": "Up to $500,000 over 4 years (3 guaranteed)",
   "e": "Early-career lupus investigators transitioning from postdoctoral training to independence.",
   "u": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
@@ -611,7 +609,7 @@
   "nom": false,
   "cd": true,
   "unv": "Rheumatology Research Foundation page could not be retrieved; deadline and full eligibility not confirmed.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  }
 ]

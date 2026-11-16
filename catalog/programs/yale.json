@@ -46,7 +46,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -71,7 +71,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -81,7 +81,7 @@
   "c": "Pilot / seed",
   "s": "open",
   "d": "2026-11-06",
-  "dt": "Letter of intent was due Oct 2, 2026; full application by Nov 6, 2026, 5 PM; revised application Jan 18, 2027; funding Jun 1, 2027",
+  "dt": "2026 cycle closed (LOI Oct 2, full application by invitation Nov 6, 2026; revisions Jan 18, 2027; funding Jun 1, 2027). Next cycle not posted",
   "a": "$40,000 direct costs per project",
   "e": "For new investigators bringing new approaches to liver biology, investigators from other fields entering liver research, or established investigators without independent R01 support. Final-year fellows with 2+ years of research, a mentor letter, and a commitment to stay at Yale may apply.",
   "u": "https://medicine.yale.edu/internal-medicine/livercenter/pilot-feasibility-grants/application-information/",
@@ -100,9 +100,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Page does not say whether a full application can be filed without the Oct 2 letter of intent"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "yale-pepper-pesc-pilot",
@@ -208,12 +207,12 @@
   "n": "YCCI Scholar Awards and Yale Physician-Scientist Development Awards",
   "f": "Yale Center for Clinical Investigation",
   "c": "Career award",
-  "s": "watch",
-  "d": null,
-  "dt": "Last cycle: letter of intent Jan 9, 2026 and application Feb 13, 2026. The 2027 call had not been posted as of Nov 5, 2026",
+  "s": "open",
+  "d": "2027-01-08",
+  "dt": "2027 call: letter of intent due Jan 8, 2027, 5 pm; full application Feb 12, 2027",
   "a": "Up to 75% salary (capped at $130,000/yr with fringe) plus up to $25,000/yr research support, for 2 years",
   "e": "For junior faculty doing basic to community-based research on human health. Applicants must be nominated or endorsed by a chair, section chief, or center director. Holders of active career development awards can get research support only.",
-  "u": "https://medicine.yale.edu/center-clinical-investigation/workforce-development-education/faculty/junior-faculty-scholars",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans",
    "all"
@@ -224,21 +223,21 @@
   "us": false,
   "nom": true,
   "cd": true,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
-  "unv": "YCCI awards may depend on renewal of Yale's NCATS CTSA; the salary cap is $120,000 on the program page and $130,000 in the 2026 call"
+  "unv": "The 2027 call lists a $130,000 salary cap (program page still says $120,000) and an earliest start of \"July 1, 2026\", likely meaning 2027."
  },
  {
   "id": "yale-ycci-postdoc-translational",
   "n": "YCCI Interdisciplinary Postdoctoral Training Program in Translational Research",
   "f": "Yale Center for Clinical Investigation",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Last cycle's application was due Jan 16, 2026; 2027 call not yet posted",
+  "s": "open",
+  "d": "2027-01-15",
+  "dt": "2027 call: application due Jan 15, 2027, 5 pm",
   "a": "1–2 years of support; amount not listed",
   "e": "For Yale postdocs in Medicine, Nursing, Public Health, Engineering, or related graduate departments training in translational research.",
-  "u": "https://medicine.yale.edu/myysm/news-article/2026-ycci-funding-opportunities-open-for-applications/",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans"
   ],
@@ -247,21 +246,20 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Funding may depend on CTSA renewal"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "yale-ycci-predoc-translational",
   "n": "YCCI Interdisciplinary Predoctoral Training Program in Translational Research",
   "f": "Yale Center for Clinical Investigation",
   "c": "Graduate fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Last cycle's application was due Mar 6, 2026; 2027 call not yet posted",
+  "s": "open",
+  "d": "2027-03-05",
+  "dt": "2027 call: application due Mar 5, 2027, 5 pm",
   "a": "not listed",
   "e": "For Yale predoctoral students in Medicine, Nursing, Public Health, Engineering, and related departments training in clinical and translational research on human health.",
-  "u": "https://medicine.yale.edu/myysm/news-article/2026-ycci-funding-opportunities-open-for-applications/",
+  "u": "https://medicine.yale.edu/news-article/2027-ycci-funding-opportunities-open-for-applications/",
   "fields": [
    "trans"
   ],
@@ -270,9 +268,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Funding may depend on CTSA renewal"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "yale-whry-pilot-project-program",
@@ -281,7 +278,7 @@
   "c": "Pilot / seed",
   "s": "open",
   "d": "2026-12-02",
-  "dt": "2026-27 cycle: letter of intent due Dec 2, 2026, 5 pm ET; invited full applications due Mar 1, 2027. Awards made for 2027.",
+  "dt": "LOI due Dec 2, 2026, 5 pm ET; invitations by Jan 15, 2027; invited full applications due Mar 1, 2027; projects start Jul 1, 2027",
   "a": "Up to $50,000 (general); up to $70,000 (Naratil Pioneer Award; Women's Health and Cancer Research Award with Yale Cancer Center)",
   "e": "Funds basic, translational, and clinical research on women's health or sex differences. Applicants must be members of the WHRY Collaborative.",
   "u": "https://medicine.yale.edu/whr/science/pilot-funding",
@@ -296,7 +293,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -590,7 +587,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -598,9 +595,9 @@
   "n": "Yale Planetary Solutions Grant Program",
   "f": "Yale Planetary Solutions",
   "c": "Pilot / seed",
-  "s": "watch",
-  "d": null,
-  "dt": "The 2026-27 cycle is closed (last info sessions Dec 2025). The 2027-28 call is not yet posted",
+  "s": "open",
+  "d": "2027-01-29",
+  "dt": "2027-28 cycle: applications open Nov 30, 2026; proposals due Jan 29, 2027",
   "a": "Initiation up to $25,000; Exploration up to $100,000; Constellation up to $250,000",
   "e": "For interdisciplinary Yale teams working on climate change, biodiversity and ecosystems, and communities. Health links are possible (e.g. climate and pregnancy outcomes). Best fit for ecology and environmental health.",
   "u": "https://planetarysolutions.yale.edu/programs/yps-grant-program",
@@ -613,9 +610,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "PI eligibility is in the FAQ, which was not reviewed"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "yale-yigh-spark-awards",
@@ -624,7 +620,7 @@
   "c": "Pilot / seed",
   "s": "watch",
   "d": null,
-  "dt": "Reviewed in cycles (most recent Spring 2026); next deadline not posted",
+  "dt": "Two review cycles a year (fall and spring); next deadline not posted",
   "a": "Up to $10,000",
   "e": "For Yale faculty who are YIGH affiliates, to start and prepare global health projects. One application per cycle. Salary effort is discouraged.",
   "u": "https://medicine.yale.edu/yigh/faculty-support-initiative/funding-and-awards/spark-awards",
@@ -641,7 +637,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {

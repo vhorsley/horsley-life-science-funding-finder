@@ -115,7 +115,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -159,7 +159,7 @@
   ],
   "us": false,
   "nom": true,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -206,7 +206,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -332,8 +332,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Each meeting has its own deadline, e.g. Nov 12, 2026 (Tumor and Host Metabolism), Nov 17 (Cardiometabolism; Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meetings)",
+  "d": "2026-11-17",
+  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Nov 17, 2026 (Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
   "a": "Up to $1,500 (reimbursed)",
   "e": "For grad students and postdocs within 8 years of a PhD/MD/DVM who attend in person and present a poster. Requires a paid abstract and a mentor letter. One award per meeting year.",
   "u": "https://www.keystonesymposia.org/financial-aid/scholarships",
@@ -346,7 +346,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -355,8 +355,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Each meeting has its own deadline (same scholarship deadlines as above, e.g. Nov 12, Nov 17, Dec 8, Dec 17, 2026)",
+  "d": "2026-11-17",
+  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Nov 17, Nov 18, Dec 8, Dec 17, 2026; Feb 23, 2027)",
   "a": "Up to $1,200 (reimbursed)",
   "e": "For grad students and postdocs (within 8 years of degree) from underrepresented groups, with disabilities, or from disadvantaged backgrounds. Must present a poster in person. US citizens or permanent residents.",
   "u": "https://keystonesymposia.org/financial-aid/URTS",
@@ -369,9 +369,8 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Assumes each meeting's listed scholarship deadline also applies to UR Trainee Scholarships; the UR page itself lists no dates."
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "ascb-cell-bio-travel-grants",
@@ -401,12 +400,12 @@
   "n": "ISSCR Annual Meeting Travel Awards",
   "f": "International Society for Stem Cell Research",
   "c": "Training & travel",
-  "s": "watch",
-  "d": null,
-  "dt": "ISSCR 2027 (San Francisco, Jun 15-18, 2027) abstract submission not yet open; travel award consideration is tied to the abstract deadline",
+  "s": "open",
+  "d": "2027-01-27",
+  "dt": "Submit an abstract to ISSCR 2027 (San Francisco, Jun 15-18) by Jan 27, 2027 and opt in; student and postdoc members only",
   "a": "not listed",
   "e": "For students and postdocs who submit an abstract to the ISSCR Annual Meeting and opt in to be considered. Can cover travel, lodging, or dependent care.",
-  "u": "https://isscr.org/travel-award-fund",
+  "u": "https://www.isscr2027.org/abstracts",
   "fields": [
    "stem"
   ],
@@ -416,7 +415,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -426,7 +425,7 @@
   "c": "Training & travel",
   "s": "watch",
   "d": null,
-  "dt": "Given twice a year (spring and fall rounds); next deadline not confirmed",
+  "dt": "Two rounds a year; most recent deadline Sep 18, 2026; spring 2027 deadline not posted",
   "a": "About $1,000 (2023 call)",
   "e": "For grad student and postdoc GSA members, to attend conferences, lab courses, or career workshops.",
   "u": "https://genetics-gsa.org/awards/delill-nasser-award-for-professional-development/",
@@ -439,7 +438,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
   "unv": "Official GSA award page could not be fetched; amount from a 2023 call notice."
  },
@@ -472,7 +471,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2026-12-17",
-  "dt": "Applications open Nov 10, 2026 and close Dec 17, 2026",
+  "dt": "Applications open Nov 10, 2026 and close Dec 17, 2026, 5 PM ET; program runs Jun 14-Aug 12, 2027",
   "a": "not listed",
   "e": "New HHMI competition for rising undergraduate juniors and seniors.",
   "u": "https://www.hhmi.org/programs/cech-fellows",
@@ -484,9 +483,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Dates come from HHMI's press release on EurekAlert; HHMI program page URL and eligibility details not fetched."
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "amgen-scholars-us",
@@ -619,7 +617,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {

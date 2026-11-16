@@ -147,7 +147,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "FY26 cycle closed (e.g., Discovery Award pre-application Jul 16, full Jul 30, 2026). No FY27 announcement posted as of Oct 28, 2026; expect pre-announcements in spring-summer 2027 if funded.",
+  "dt": "FY26 cycle closed; CDMRP lists no FY27 opportunities as of Nov 13, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -164,7 +164,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -188,7 +188,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -216,7 +216,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -245,7 +245,7 @@
  },
  {
   "id": "wellcome-leap-ampt",
-  "n": "Wellcome Leap AMPt (Autoimmunity in Menopause and Postpartum Transitions)",
+  "n": "Wellcome Leap AMPt (Autoimmune in Menopause and Pregnancy Transitions)",
   "f": "Wellcome Leap",
   "c": "Research grant",
   "s": "open",
@@ -253,7 +253,7 @@
   "dt": "Abstract portal opens Nov 25, 2026; 7-page abstracts due Dec 2, 2026, 11:59 p.m. ET. Invited 25-page full proposals due Jan 21, 2027; decisions Feb 20, 2027.",
   "a": "$50M program over 3 years (co-funded by Pivotal); per-award size not listed",
   "e": "Open to universities, companies, and government or nonprofit labs in any country; awardees must sign Wellcome Leap's MARFA/CORFA. Focus on autoimmune flares and onset (RA, MS, lupus) around postpartum and menopause: immune-endocrine modeling, blood biomarkers for prediction, and timed interventions.",
-  "u": "https://wellcomeleap.org/program/ampt/",
+  "u": "https://wellcomeleap.org/programs/ampt/",
   "fields": [
    "imm",
    "fib",
@@ -271,7 +271,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -333,7 +333,7 @@
   "dt": "Proposals due Dec 1, 2026, 3 p.m. Central (ProposalCentral opened Oct 1); awards start Apr 1, 2027.",
   "a": "$77,000/yr including 10% indirects, 3 years ($231,000)",
   "e": "Faculty up to assistant professor within 6 years of first faculty appointment (postdocs may apply if appointed by start). Citizens, permanent residents and several visa types (e.g., H-1B, O-1). Must be an AHA Professional Member; K99/R00 and R01 holders not eligible. Cardiovascular and brain health research.",
-  "u": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award",
+  "u": "https://professional.heart.org/en/research-programs/application-information/career-development-award",
   "fields": [
    "cardio",
    "neuro"
@@ -345,8 +345,7 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "unv": "AHA program web page failed to load; details taken from AHA's own 2027 CDA RFP PDF on professional.heart.org.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -490,7 +489,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -512,7 +511,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  }
 ]

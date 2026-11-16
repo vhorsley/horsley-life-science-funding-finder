@@ -6,7 +6,7 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET",
+  "dt": "2028 competition (now combined with the Hrabowski Scholars); opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET. Runs every other year",
   "a": "Postdoc salary plus yearly expense funds for up to 2 years; faculty-phase support as Freeman Hrabowski Scholars (dollar amount not listed on page)",
   "e": "PhD/MD with no more than 7 years of postdoctoral experience as of Dec 15, 2026, in basic biological or biomedical science at an HHMI-eligible institution. Must plan to start a tenure-track job by May 1, 2030. Must be authorized to work in the US (no citizenship requirement).",
   "u": "https://www.hhmi.org/hgf-mpd",
@@ -18,7 +18,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -138,7 +138,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -209,7 +209,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
   "unv": "Official page lists recurring 'June 1 and December 1' without a year"
  },
@@ -244,10 +244,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Annual cycle; last cycle had eligibility Oct 17, LOI Nov 1, full application Nov 15, 2025",
+  "dt": "2026-27 cycle closed (eligibility Oct 15, LOI Nov 1, full application Nov 15, 2026); next cycle expected fall 2027",
   "a": "Up to $70,000/yr for 3 years (min. $65,000/yr salary) plus up to $3,600/yr childcare",
   "e": "Postdocs with 3 years or less of postdoctoral training at award start. Research must be directly relevant to blood cancers.",
-  "u": "https://bloodcancerunited.org/research/grants/career-development-program-cdp",
+  "u": "https://bloodcancerunited.org/research/career-development-program-cdp-0",
   "fields": [
    "cancer"
   ],
@@ -259,9 +259,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "2026-2027 cycle dates not posted on official page as of Nov 5, 2026; usual timing (Oct-Nov) may already have passed"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "bcu-cdp-special-fellow",
@@ -270,10 +269,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Annual cycle; last cycle had eligibility Oct 17, LOI Nov 1, full application Nov 15, 2025",
+  "dt": "2026-27 cycle closed (eligibility Oct 15, LOI Nov 1, full application Nov 15, 2026); next cycle expected fall 2027",
   "a": "Up to $75,000/yr for 2-3 years (min. $70,000/yr salary) plus up to $3,600/yr childcare",
   "e": "Postdocs or instructors with 3-5 years of postdoctoral training at award start, still in a mentored blood cancer research position.",
-  "u": "https://bloodcancerunited.org/research/grants/career-development-program-cdp",
+  "u": "https://bloodcancerunited.org/research/career-development-program-cdp-0",
   "fields": [
    "cancer"
   ],
@@ -285,9 +284,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "2026-2027 cycle dates not posted on official page as of Nov 5, 2026"
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "simons-plant-biology-postdoc",
@@ -314,7 +312,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -337,7 +335,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -546,7 +544,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
   "unv": "2027 LOI date not yet posted"
  },
@@ -648,7 +646,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
   "unv": "Fellowship-specific amount not listed"
  },
@@ -703,7 +701,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -781,7 +779,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  }
 ]

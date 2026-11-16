@@ -29,8 +29,8 @@
   "f": "National Institutes of Health",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions/renewals Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). Parent NOFOs PA-25-304 (CT not allowed) and PA-25-306 (CT required) expire Jan 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions Mar 16, Jul 16, Nov 16. Parent NOFOs PA-25-304 (CT not allowed) and PA-25-306 (CT required) expire Jan 8, 2028. Up to $275K direct over 2 years, max $200K in any year.",
   "a": "Up to 2 years; combined direct-cost cap set in NOFO",
   "e": "Early-stage, high-risk exploratory projects; preliminary data not required. Not all NIH institutes accept parent R21s. NIH caps each PI at six counted applications per calendar year (NOT-OD-25-132); continuous submission ended Aug 2026 and late submissions are limited to 2 weeks with PI-related reasons (NOT-OD-26-064).",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -43,8 +43,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Direct-cost cap (traditionally $275K over 2 years) not re-checked on the NOFO this session.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -53,8 +52,8 @@
   "f": "National Institutes of Health",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). Parent NOFO PA-25-302 expires Jan 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions Mar 16, Jul 16, Nov 16. Parent NOFO PA-25-302 expires Jan 8, 2028. Up to $50K direct per year for 2 years.",
   "a": "Up to 2 years; small budget set in NOFO",
   "e": "Small pilot, secondary-data, or methods projects. Only some NIH institutes participate (e.g., NCI joined in 2026), so check the participating-IC list. NIH caps each PI at six counted applications per calendar year (NOT-OD-25-132); continuous submission ended Aug 2026 and late submissions are limited to 2 weeks with PI-related reasons (NOT-OD-26-064).",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -67,8 +66,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Budget cap (traditionally $50K direct/yr) not re-checked this session.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -226,8 +224,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, 2027 (last new date under PA-24-193/PA-24-194, which expire May 2027; a reissue is expected).",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027 (last cycle before PA-24-193/PA-24-194 expire May 8, 2027). NCI uses its own K99 (PAR-25-135).",
   "a": "K99 up to 2 years mentored; R00 up to 3 years at up to $249,000 total costs/yr",
   "e": "Postdocs with no more than 4 years of postdoctoral experience at the due date; no citizenship requirement. NCI left the parent K99 in 2025 and runs its own version. NIH gave temporary eligibility extensions after the 2025 funding lapse (NOT-OD-26-021).",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html",
@@ -240,7 +238,7 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -249,8 +247,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, Jun 12, Oct 12 (next new Feb 12, 2027). Parent NOFOs PA-24-175/176 expire May 8, 2027.",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-175/176 expire May 8, 2027.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Mentored research-doctorate scientists (often junior faculty or senior postdocs) building independence; only some institutes participate, each with its own rules.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -264,8 +262,7 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "unv": "Citizenship/PR requirement is the usual K rule but was not re-read on the NOFO this session.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -274,8 +271,8 @@
   "f": "National Institutes of Health",
   "c": "Career award",
   "s": "open",
-  "d": "2026-11-12",
-  "dt": "Resubmissions Nov 12, 2026; new applications Feb 12, Jun 12, Oct 12 (next new Feb 12, 2027). Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027.",
+  "d": "2027-02-12",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027. At least 75% effort required.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Clinician-scientists with a clinical doctorate (MD, DO, DDS, etc.): K08 covers lab/translational research, K23 patient-oriented research. Requires a mentor and protected research effort.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -290,8 +287,7 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "unv": "Citizenship/PR requirement and effort level are standard K rules, not re-read on the NOFOs this session.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -313,7 +309,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -357,7 +353,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -379,8 +375,7 @@
   ],
   "us": true,
   "nom": false,
-  "unv": "Due dates read from a copy of the full NOFO PDF; simpler.grants.gov confirms the opportunity and the Apr 2029 close date. Institute participation not checked.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -405,7 +400,7 @@
   "us": true,
   "nom": false,
   "unv": "Citizenship/PR rule and debt threshold not shown on the announcement; US-only flag is the long-standing LRP rule.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -431,8 +426,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Award caps and the reported HHS limit of 9 submissions per company per year come from secondary sources, not the NOFO.",
-  "checked": "2026-11-05",
+  "unv": "Award caps in PA-27-100 vary by institute and are typical rather than hard limits; the reported limit of 9 submissions per company per year is not in the NOFO.",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -470,8 +465,8 @@
   "f": "National Institutes of Health (NIMH; ORWH may co-fund)",
   "c": "Pilot / seed",
   "s": "open",
-  "d": "2026-11-16",
-  "dt": "Resubmissions/revisions Nov 16, 2026; new applications Feb 16, Jun 16, Oct 16 (next new Feb 16, 2027). 5 PM local time. NOFO expires Jan 8, 2028.",
+  "d": "2027-02-16",
+  "dt": "New applications Feb 16, Jun 16, Oct 16 (next Feb 16, 2027); resubmissions/revisions Mar 16, Jul 16, Nov 16. 5 PM local time. NOFO expires Jan 8, 2028.",
   "a": "Up to $275,000 direct costs over 2 years, no more than $200,000 in any year",
   "e": "Exploratory, higher-risk projects on mood disruption and psychosis during the menopause transition; suits work with little preliminary data or using existing datasets. Participants' menopause-transition status must be verified. Clinical trials optional; no renewals. Any PI with the needed skills; foreign organizations eligible. Companion R01 is PAR-25-281.",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-282.html",
@@ -490,6 +485,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-11-16"
  }
 ]

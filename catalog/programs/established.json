@@ -4,9 +4,9 @@
   "n": "Wellcome Discovery Awards",
   "f": "Wellcome",
   "c": "Research grant",
-  "s": "watch",
+  "s": "rolling",
   "d": null,
-  "dt": "Current round opened Sep 2026 with a November 2026 cutoff; exact date not confirmed",
+  "dt": "No fixed deadline: apply any time; next shortlisting Mar 9-11, 2027, decisions around Jul 2027",
   "a": "Average about £3.5M, up to 8 years",
   "e": "Lead organisation must be in the UK or an eligible low- or middle-income country in Africa or South or South-East Asia, so a US-based PI cannot lead. US-based researchers can join as co-applicants.",
   "u": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
@@ -19,9 +19,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Page says both 'no deadlines' and 'deadline November 2026'; exact date not confirmed."
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "simons-collaborations-ecology-evolution",
@@ -80,7 +79,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "2026 LOI deadline has passed; next cycle not posted",
+  "dt": "2026 cycle closed (LOI Feb 18, 2026); 2027 call not posted",
   "a": "$555,000 over 3 years (2 awards)",
   "e": "Full-time assistant professor or higher working on the basic biology of aging. Investigators new to aging research are welcome.",
   "u": "https://www.afar.org/funding-opportunities",
@@ -93,7 +92,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -119,7 +118,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -175,7 +174,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
   "unv": "Award size and detailed eligibility are in the call document, which was not reviewed."
  },
@@ -204,7 +203,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -232,7 +231,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -314,7 +313,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -369,7 +368,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -395,7 +394,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -475,7 +474,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -552,7 +551,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -601,7 +600,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -628,7 +627,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -638,10 +637,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-01",
-  "dt": "Applications due Dec 1, 2026",
+  "dt": "Applications due Dec 1, 2026; renewals Jan 1, 2027",
   "a": "not listed",
   "e": "Mid-career award for pediatric dermatology research in a US dermatology department.",
-  "u": "https://dermatologyfoundation.org/rap/",
+  "u": "https://dermatologyfoundation.org/rap/df-pedra-pediatric-dermatology-mid-career-research-award/",
   "fields": [
    "derm"
   ],
@@ -651,37 +650,9 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05",
-  "unv": "Only the deadline was confirmed on the program overview page; detailed eligibility not reviewed."
- },
- {
-  "id": "df-bms-psoriasis",
-  "n": "Bristol Myers Squibb Psoriasis Research Award",
-  "f": "Dermatology Foundation",
-  "c": "Research grant",
-  "s": "open",
-  "d": "2026-12-01",
-  "dt": "Applications due Dec 1, 2026 via the mid-career portal",
-  "a": "not listed",
-  "e": "Psoriasis research award run through the Dermatology Foundation's mid-career program, in a US dermatology department.",
-  "u": "https://dermatologyfoundation.org/rap/",
-  "fields": [
-   "derm",
-   "imm"
-  ],
-  "t": [
-   "psoriasis"
-  ],
-  "stages": [
-   "tt",
-   "ten"
-  ],
-  "us": false,
-  "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Only the deadline was confirmed on the program overview page; eligibility and amount not reviewed."
+  "unv": "Award amount not shown on the program page."
  },
  {
   "id": "leo-foundation-research-grants",
@@ -703,7 +674,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -731,7 +702,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -786,7 +757,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -838,7 +809,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -846,12 +817,12 @@
   "n": "Lupus Insight Prize",
   "f": "Lupus Research Alliance",
   "c": "Prize",
-  "s": "watch",
-  "d": null,
-  "dt": "2027 request for nominations is posted; nomination deadline not confirmed",
-  "a": "not listed",
+  "s": "open",
+  "d": "2027-01-04",
+  "dt": "Nominations due Jan 4, 2027, 5 pm ET",
+  "a": "$100,000",
   "e": "Nominated prize for an investigator with a new research insight relevant to lupus.",
-  "u": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
+  "u": "https://www.lupusresearch.org/wp-content/uploads/2026/06/2027-LIP-RFN.pdf",
   "fields": [
    "fib",
    "imm"
@@ -865,9 +836,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Nomination deadline is in the 2027 nominations document, which was not reviewed."
+  "checked": "2026-11-16",
+  "added": "2026-11-05"
  },
  {
   "id": "rrf-innovative-research-award",
@@ -920,7 +890,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -943,7 +913,7 @@
   ],
   "us": false,
   "nom": true,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -1024,7 +994,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -1050,7 +1020,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -1073,7 +1043,7 @@
   ],
   "us": false,
   "nom": true,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -1095,7 +1065,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-11-16",
   "added": "2026-11-05"
  },
  {
@@ -1126,5 +1096,32 @@
    "u": "https://medicine.yale.edu/faculty/academic-professional-development/faculty-development/awards/nominations/"
   },
   "unv": "Current-cycle FNIH nomination dates not confirmed."
+ },
+ {
+  "id": "bd2-discovery-research-grants",
+  "n": "BD² Discovery Research Grants (Cycle 5)",
+  "f": "Breakthrough Discoveries for thriving with Bipolar Disorder (BD²)",
+  "c": "Research grant",
+  "s": "open",
+  "d": "2026-11-20",
+  "dt": "2-page letter of intent due Nov 20, 2026, 11:59 pm PT; full-proposal invitations Dec 18, 2026; invited full proposals due Feb 19, 2027",
+  "a": "Up to $1.25M per year for 4 years (up to $5M per team, indirects included and capped at 15%)",
+  "e": "Teams of 3-5 PIs with independent faculty posts at non-profit academic or research institutions worldwide; at least one early-career PI and at least two disciplines. Projects must test a hypothesis about a biological mechanism that causes a feature of bipolar disorder; observational and treatment-efficacy studies are not the focus. Open-science requirements apply.",
+  "u": "https://www.bipolardiscoveries.org/funding/rfa-opportunities/",
+  "fields": [
+   "neuro",
+   "gen"
+  ],
+  "t": [
+   "mental-health"
+  ],
+  "stages": [
+   "tt",
+   "ten"
+  ],
+  "us": false,
+  "nom": false,
+  "added": "2026-11-16",
+  "checked": "2026-11-16"
  }
 ]
