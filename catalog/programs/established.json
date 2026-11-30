@@ -294,9 +294,9 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-11-30",
-  "dt": "Rolling until Nov 30, 2026, 5 pm ET",
+  "dt": "Rolling until Nov 30, 2026, 5 pm ET; no 2027 window posted",
   "a": "Up to $125,000 for 1 year, direct costs only",
-  "e": "Bridge funding for a CF-relevant R01 (or equivalent) that scored 1–45 but was not funded and can be resubmitted within a year.",
+  "e": "Bridge funding for a CF-relevant NIH R01 that scored 45 or better and went to council in the last 12 months but was not funded (R21s no longer accepted).",
   "u": "https://www.cff.org/researchers/cffnih-r01-unfunded-award",
   "fields": [
    "cell",
@@ -313,7 +313,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -661,7 +661,7 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-11-23",
-  "dt": "International call closes Nov 23, 2026, 16:00 CET; a separate Europe-only call follows Jul 30, 2027",
+  "dt": "2026 international call closed Nov 23, 2026; now one international call a year (next date not posted). Separate European call Jun 10 to Jul 30, 2027",
   "a": "not listed",
   "e": "Open to researchers worldwide working on mechanisms or clinical problems of skin disease. Skin cancer research and projects involving companies are not funded; overhead capped at 5%.",
   "u": "https://leo-foundation.org/en/grants-and-awards/research-grants/",
@@ -674,7 +674,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -1104,7 +1104,7 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-11-20",
-  "dt": "2-page letter of intent due Nov 20, 2026, 11:59 pm PT; full-proposal invitations Dec 18, 2026; invited full proposals due Feb 19, 2027",
+  "dt": "Cycle 5 LOI closed Nov 20, 2026; invited full proposals due Feb 19, 2027. Next cycle not announced (past RFAs came out each September)",
   "a": "Up to $1.25M per year for 4 years (up to $5M per team, indirects included and capped at 15%)",
   "e": "Teams of 3-5 PIs with independent faculty posts at non-profit academic or research institutions worldwide; at least one early-career PI and at least two disciplines. Projects must test a hypothesis about a biological mechanism that causes a feature of bipolar disorder; observational and treatment-efficacy studies are not the focus. Open-science requirements apply.",
   "u": "https://www.bipolardiscoveries.org/funding/rfa-opportunities/",
@@ -1122,6 +1122,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-16",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  }
 ]

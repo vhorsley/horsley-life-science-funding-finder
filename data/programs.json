@@ -515,7 +515,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "2-page letter of intent due Nov 20, 2026, 11:59 pm PT; full-proposal invitations Dec 18, 2026; invited full proposals due Feb 19, 2027",
+  "dt": "Cycle 5 LOI closed Nov 20, 2026; invited full proposals due Feb 19, 2027. Next cycle not announced (past RFAs came out each September)",
   "a": "Up to $1.25M per year for 4 years (up to $5M per team, indirects included and capped at 15%)",
   "e": "Teams of 3-5 PIs with independent faculty posts at non-profit academic or research institutions worldwide; at least one early-career PI and at least two disciplines. Projects must test a hypothesis about a biological mechanism that causes a feature of bipolar disorder; observational and treatment-efficacy studies are not the focus. Open-science requirements apply.",
   "u": "https://www.bipolardiscoveries.org/funding/rfa-opportunities/",
@@ -533,7 +533,7 @@
    "mental-health"
   ],
   "added": "2026-11-16",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "beckman-postdoctoral-fellows",
@@ -899,7 +899,7 @@
    "lupus"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -923,7 +923,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -932,7 +932,7 @@
   "f": "U.S. Department of Defense, CDMRP",
   "c": "Research grant",
   "s": "watch",
-  "dt": "FY26 cycle closed; CDMRP lists no FY27 opportunities as of Nov 13, 2026 (FY27 depends on appropriations)",
+  "dt": "FY26 cycle closed; no FY27 announcements posted as of Nov 30, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -950,7 +950,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -1013,9 +1013,9 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-11-30",
-  "dt": "Rolling until Nov 30, 2026, 5 pm ET",
+  "dt": "Rolling until Nov 30, 2026, 5 pm ET; no 2027 window posted",
   "a": "Up to $125,000 for 1 year, direct costs only",
-  "e": "Bridge funding for a CF-relevant R01 (or equivalent) that scored 1–45 but was not funded and can be resubmitted within a year.",
+  "e": "Bridge funding for a CF-relevant NIH R01 that scored 45 or better and went to council in the last 12 months but was not funded (R21s no longer accepted).",
   "u": "https://www.cff.org/researchers/cffnih-r01-unfunded-award",
   "fields": [
    "cell",
@@ -1033,7 +1033,7 @@
    "cf"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "cff-ptac-research-grants",
@@ -1463,7 +1463,7 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2027-01-22",
-  "dt": "Applications accepted all year; next cut-off Jan 22, 2027, 14:00 CET",
+  "dt": "Applications accepted all year; next cut-off Jan 22, 2027, 14:00 CET (then the 2nd Friday of July)",
   "a": "Salary/stipend, relocation allowance and child support for up to 2 years",
   "e": "PhD within 2 years of application and at least one first-author paper. Must change country; mobility rules depend on EMBC member and partner countries. Hosted mainly in Europe.",
   "u": "https://www.embo.org/fellowships/postdoctoral-fellowships/",
@@ -1477,7 +1477,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-30"
  },
  {
   "id": "fulbright-us-student",
@@ -1581,7 +1581,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2027-01-29",
-  "dt": "Institutional nominations due the last Friday in January, 5 p.m. Central (Jan 29, 2027). Yale sets an earlier internal deadline.",
+  "dt": "Foundation nomination deadline Fri Jan 29, 2027, 5 p.m. Central; awards announced Mar 26, 2027. Yale sets an earlier internal deadline.",
   "a": "Up to $7,500/yr for 1-2 years",
   "e": "Sophomores and juniors planning research careers in natural sciences, math or engineering, GPA 3.0+. US citizens, nationals or permanent residents. Students must be nominated by their institution.",
   "u": "https://goldwaterscholarship.gov/",
@@ -1593,9 +1593,8 @@
   ],
   "us": true,
   "nom": true,
-  "unv": "Funder's dates page gives the rule (last Friday in January) without a year; Jan 29, 2027 is computed from that rule.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-30"
  },
  {
   "id": "gsa-delill-nasser-award",
@@ -1603,8 +1602,8 @@
   "f": "Genetics Society of America",
   "c": "Training & travel",
   "s": "watch",
-  "dt": "Two rounds a year; most recent deadline Sep 18, 2026; spring 2027 deadline not posted",
-  "a": "About $1,000 (2023 call)",
+  "dt": "Closed; GSA's page still shows the Apr 3, 2026 cycle. Spring deadlines are usually mid-April and fall deadlines mid-September; 2027 dates not posted",
+  "a": "$1,000",
   "e": "For grad student and postdoc GSA members, to attend conferences, lab courses, or career workshops.",
   "u": "https://genetics-gsa.org/awards/delill-nasser-award-for-professional-development/",
   "fields": [
@@ -1616,9 +1615,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Official GSA award page could not be fetched; amount from a 2023 call notice.",
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -1952,7 +1950,7 @@
   "nom": false,
   "unv": "Citizenship and class-year rules not shown on pages fetched.",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-30"
  },
  {
   "id": "kanders-churchill-scholarship",
@@ -2005,9 +2003,9 @@
   "n": "Keystone Symposia Scholarships",
   "f": "Keystone Symposia",
   "c": "Training & travel",
-  "s": "watch",
-  "d": null,
-  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Nov 17, 2026 (Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
+  "s": "open",
+  "d": "2026-12-08",
+  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
   "a": "Up to $1,500 (reimbursed)",
   "e": "For grad students and postdocs within 8 years of a PhD/MD/DVM who attend in person and present a poster. Requires a paid abstract and a mentor letter. One award per meeting year.",
   "u": "https://www.keystonesymposia.org/financial-aid/scholarships",
@@ -2020,6 +2018,7 @@
   ],
   "us": false,
   "nom": false,
+  "unv": "Per-meeting dates from the Nov 16 check; Keystone's page could not be reloaded on Nov 30.",
   "added": "2026-11-05",
   "checked": "2026-11-16"
  },
@@ -2028,9 +2027,9 @@
   "n": "Keystone Symposia UR Trainee Scholarships",
   "f": "Keystone Symposia",
   "c": "Training & travel",
-  "s": "watch",
-  "d": null,
-  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Nov 17, Nov 18, Dec 8, Dec 17, 2026; Feb 23, 2027)",
+  "s": "open",
+  "d": "2026-12-08",
+  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Dec 8, Dec 17, 2026; Feb 23, 2027)",
   "a": "Up to $1,200 (reimbursed)",
   "e": "For grad students and postdocs (within 8 years of degree) from underrepresented groups, with disabilities, or from disadvantaged backgrounds. Must present a poster in person. US citizens or permanent residents.",
   "u": "https://keystonesymposia.org/financial-aid/URTS",
@@ -2043,6 +2042,7 @@
   ],
   "us": true,
   "nom": false,
+  "unv": "Per-meeting dates from the Nov 16 check; Keystone's page could not be reloaded on Nov 30.",
   "added": "2026-11-05",
   "checked": "2026-11-16"
  },
@@ -2098,7 +2098,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "International call closes Nov 23, 2026, 16:00 CET; a separate Europe-only call follows Jul 30, 2027",
+  "dt": "2026 international call closed Nov 23, 2026; now one international call a year (next date not posted). Separate European call Jun 10 to Jul 30, 2027",
   "a": "not listed",
   "e": "Open to researchers worldwide working on mechanisms or clinical problems of skin disease. Skin cancer research and projects involving companies are not funded; overhead capped at 5%.",
   "u": "https://leo-foundation.org/en/grants-and-awards/research-grants/",
@@ -2112,7 +2112,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "lra-global-team-science",
@@ -2623,7 +2623,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-11-30"
  },
  {
   "id": "nih-academic-internship-program",
@@ -2907,7 +2907,7 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "FY2027 cycle opened Sep 1, 2026; closes Nov 19, 2026.",
+  "dt": "FY2027 cycle closed Nov 19, 2026; FY2028 dates not posted (past cycles opened around Sep 1)",
   "a": "Up to $100,000 of educational debt repaid for a 2-year research commitment",
   "e": "Researchers doing NIH-mission research at least 20 hrs/week at a nonprofit or government institution. FY2027 has three subcategories: Clinical (L30), Pediatric (L40), FOCUS (L70).",
   "u": "https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/09/fy27-nih-extramural-loan-repayment-program-now-accepting-applications",
@@ -2923,7 +2923,7 @@
   "nom": false,
   "unv": "Citizenship/PR rule and debt threshold not shown on the announcement; US-only flag is the long-standing LRP rule.",
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "nih-postbac-irta",
@@ -3064,6 +3064,7 @@
   ],
   "us": true,
   "nom": false,
+  "unv": "The program page still shows an older cycle; the Jan 26, 2027 date could not be reconfirmed on Nov 30, 2026.",
   "added": "2026-11-05",
   "checked": "2026-11-05"
  },
@@ -3478,7 +3479,7 @@
   "c": "Graduate fellowship",
   "s": "watch",
   "d": null,
-  "dt": "A local P.E.O. chapter must nominate between Aug 20 and Nov 20, 2026; the nominee then has 45 days to apply",
+  "dt": "2027-28 nominations closed Nov 20, 2026. Local chapters nominate each year Aug 20 to Nov 20; nominees then have 45 days to apply",
   "a": "Partial support for study and research (amount not listed)",
   "e": "For women in doctoral programs at US or Canadian institutions who are within about 2 years of finishing, with at least one full year left. US or Canadian citizens or permanent residents. A local P.E.O. chapter must sponsor the nomination.",
   "u": "https://www.peointernational.org/psa-eligibility-requirements",
@@ -3491,7 +3492,7 @@
   "us": false,
   "nom": true,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "pew-biomedical-scholars",
@@ -4173,7 +4174,7 @@
   "f": "Yale Office of the Provost (AI initiatives)",
   "c": "Pilot / seed",
   "s": "watch",
-  "dt": "The 2026 round closed Feb 6, 2026; a 2027 call had not been posted as of Nov 5, 2026",
+  "dt": "The 2026 round closed Feb 6, 2026; no 2027 call posted as of Nov 30, 2026",
   "a": "Research projects up to $100,000; workshops up to $20,000",
   "e": "For interdisciplinary teams of 2 or more faculty from at least 2 Yale departments, led by a full-time faculty or staff member eligible to be PI. Each PI may lead one proposal.",
   "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2026",
@@ -4188,7 +4189,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -4339,7 +4340,7 @@
   "c": "Translational / startup",
   "s": "watch",
   "d": null,
-  "dt": "Apply via InfoReady by Nov 19, 2026, 11:59 PM; awards announced May 1, 2027; funding starts Jul 1, 2027",
+  "dt": "2026 cycle closed Nov 19, 2026; awards announced May 1, 2027, funding from Jul 1, 2027. Next cycle not posted",
   "a": "$50,000–$100,000 for 1 year, competitively renewable through year 3",
   "e": "Open to all Yale faculty, ladder and non-ladder research track, and multi-PI teams are welcome. Postdocs apply through a supervising faculty member. Projects need a long-term translational goal (therapeutics, diagnostics, tolerogenic vaccines, platforms, mechanisms) in autoimmune or allergic disease.",
   "u": "https://medicine.yale.edu/colton-center-for-autoimmunity/our-grants",
@@ -4355,15 +4356,16 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "yale-deans-research-fellowship",
   "n": "Yale College Dean's Research Fellowship & Rosenfeld Science Scholars",
   "f": "Yale College",
   "c": "Undergraduate program",
-  "s": "watch",
-  "dt": "2026 deadline was Feb 19, 2026; 2027 deadline not yet posted (expected mid-Feb 2027).",
+  "s": "open",
+  "d": "2027-02-18",
+  "dt": "2027 deadline Feb 18, 2027, 11 pm ET (apply via studentgrants.yale.edu)",
   "a": "$5,000 stipend for 10+ weeks",
   "e": "Yale College sophomores and juniors doing full-time summer research at Yale with a Yale faculty mentor; no clinical research. Rosenfeld track needs significant prior research and GPA 3.8+.",
   "u": "https://science.yalecollege.yale.edu/node/78",
@@ -4375,9 +4377,9 @@
   ],
   "us": false,
   "nom": false,
+  "unv": "2027 date is from the Yale College Science & QR funding listing; the fellowship's own page still shows the 2026 date.",
   "added": "2026-11-05",
-  "checked": "2026-11-16",
-  "d": null
+  "checked": "2026-11-30"
  },
  {
   "id": "yale-drc-pilot-feasibility",
@@ -4410,8 +4412,9 @@
   "n": "Yale College First-Year Summer Research Fellowship in the Sciences & Engineering",
   "f": "Yale College",
   "c": "Undergraduate program",
-  "s": "watch",
-  "dt": "2026 deadline was Mar 4, 2026; 2027 deadline not yet posted (expected early Mar 2027).",
+  "s": "open",
+  "d": "2027-03-03",
+  "dt": "2027 deadline Mar 3, 2027, 11 pm ET (apply via studentgrants.yale.edu)",
   "a": "$5,000 stipend for 10 weeks",
   "e": "Yale College first-years doing full-time summer research at Yale with a Yale faculty mentor in natural sciences, engineering, math or CS. Apply via studentgrants.yale.edu.",
   "u": "https://science.yalecollege.yale.edu/node/76",
@@ -4423,9 +4426,9 @@
   ],
   "us": false,
   "nom": false,
+  "unv": "2027 date is from the Yale College Science & QR funding listing; the fellowship's own page still shows the 2026 date.",
   "added": "2026-11-05",
-  "checked": "2026-11-16",
-  "d": null
+  "checked": "2026-11-30"
  },
  {
   "id": "yale-healthtech-works",
@@ -4462,7 +4465,7 @@
   "dt": "2026 cycle closed (LOI Oct 2, full application by invitation Nov 6, 2026; revisions Jan 18, 2027; funding Jun 1, 2027). Next cycle not posted",
   "a": "$40,000 direct costs per project",
   "e": "For new investigators bringing new approaches to liver biology, investigators from other fields entering liver research, or established investigators without independent R01 support. Final-year fellows with 2+ years of research, a mentor letter, and a commitment to stay at Yale may apply.",
-  "u": "https://medicine.yale.edu/internal-medicine/livercenter/pilot-feasibility-grants/application-information/",
+  "u": "https://medicine.yale.edu/intmed/livercenter/pilot-feasibility-grants/application-information/",
   "fields": [
    "metab",
    "trans",
@@ -4479,7 +4482,7 @@
    "liver"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "yale-md-short-term-research",
@@ -4921,7 +4924,7 @@
    "global-health"
   ],
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  }
 ]

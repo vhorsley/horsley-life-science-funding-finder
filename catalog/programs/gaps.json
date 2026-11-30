@@ -147,7 +147,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "FY26 cycle closed; CDMRP lists no FY27 opportunities as of Nov 13, 2026 (FY27 depends on appropriations)",
+  "dt": "FY26 cycle closed; no FY27 announcements posted as of Nov 30, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -164,7 +164,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -188,7 +188,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -216,7 +216,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -454,7 +454,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2027-01-29",
-  "dt": "Institutional nominations due the last Friday in January, 5 p.m. Central (Jan 29, 2027). Yale sets an earlier internal deadline.",
+  "dt": "Foundation nomination deadline Fri Jan 29, 2027, 5 p.m. Central; awards announced Mar 26, 2027. Yale sets an earlier internal deadline.",
   "a": "Up to $7,500/yr for 1-2 years",
   "e": "Sophomores and juniors planning research careers in natural sciences, math or engineering, GPA 3.0+. US citizens, nationals or permanent residents. Students must be nominated by their institution.",
   "u": "https://goldwaterscholarship.gov/",
@@ -466,8 +466,7 @@
   ],
   "us": true,
   "nom": true,
-  "unv": "Funder's dates page gives the rule (last Friday in January) without a year; Jan 29, 2027 is computed from that rule.",
-  "checked": "2026-11-05",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -475,9 +474,9 @@
   "n": "Yale College First-Year Summer Research Fellowship in the Sciences & Engineering",
   "f": "Yale College",
   "c": "Undergraduate program",
-  "s": "watch",
-  "d": null,
-  "dt": "2026 deadline was Mar 4, 2026; 2027 deadline not yet posted (expected early Mar 2027).",
+  "s": "open",
+  "d": "2027-03-03",
+  "dt": "2027 deadline Mar 3, 2027, 11 pm ET (apply via studentgrants.yale.edu)",
   "a": "$5,000 stipend for 10 weeks",
   "e": "Yale College first-years doing full-time summer research at Yale with a Yale faculty mentor in natural sciences, engineering, math or CS. Apply via studentgrants.yale.edu.",
   "u": "https://science.yalecollege.yale.edu/node/76",
@@ -489,17 +488,18 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
-  "added": "2026-11-05"
+  "checked": "2026-11-30",
+  "added": "2026-11-05",
+  "unv": "2027 date is from the Yale College Science & QR funding listing; the fellowship's own page still shows the 2026 date."
  },
  {
   "id": "yale-deans-research-fellowship",
   "n": "Yale College Dean's Research Fellowship & Rosenfeld Science Scholars",
   "f": "Yale College",
   "c": "Undergraduate program",
-  "s": "watch",
-  "d": null,
-  "dt": "2026 deadline was Feb 19, 2026; 2027 deadline not yet posted (expected mid-Feb 2027).",
+  "s": "open",
+  "d": "2027-02-18",
+  "dt": "2027 deadline Feb 18, 2027, 11 pm ET (apply via studentgrants.yale.edu)",
   "a": "$5,000 stipend for 10+ weeks",
   "e": "Yale College sophomores and juniors doing full-time summer research at Yale with a Yale faculty mentor; no clinical research. Rosenfeld track needs significant prior research and GPA 3.8+.",
   "u": "https://science.yalecollege.yale.edu/node/78",
@@ -511,7 +511,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
-  "added": "2026-11-05"
+  "checked": "2026-11-30",
+  "added": "2026-11-05",
+  "unv": "2027 date is from the Yale College Science & QR funding listing; the fellowship's own page still shows the 2026 date."
  }
 ]
