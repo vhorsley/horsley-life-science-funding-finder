@@ -225,7 +225,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027 (last cycle before PA-24-193/PA-24-194 expire May 8, 2027). NCI uses its own K99 (PAR-25-135).",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-193/PA-24-194 to Nov 13, 2027 and added new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12). NCI uses its own K99 (PAR-25-135).",
   "a": "K99 up to 2 years mentored; R00 up to 3 years at up to $249,000 total costs/yr",
   "e": "Postdocs with no more than 4 years of postdoctoral experience at the due date; no citizenship requirement. NCI left the parent K99 in 2025 and runs its own version. NIH gave temporary eligibility extensions after the 2025 funding lapse (NOT-OD-26-021).",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html",
@@ -238,7 +238,7 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -248,7 +248,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-175/176 expire May 8, 2027.",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-175/176 to Nov 13, 2027, adding new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12).",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Mentored research-doctorate scientists (often junior faculty or senior postdocs) building independence; only some institutes participate, each with its own rules.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -262,7 +262,7 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {
@@ -272,7 +272,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027. At least 75% effort required.",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-181/182 (K08) and PA-24-184/185 (K23) to Nov 13, 2027, adding new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12). At least 75% effort required.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Clinician-scientists with a clinical doctorate (MD, DO, DDS, etc.): K08 covers lab/translational research, K23 patient-oriented research. Requires a mentor and protected research effort.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -287,7 +287,7 @@
   "us": true,
   "nom": false,
   "cd": true,
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "added": "2026-11-05"
  },
  {

@@ -184,7 +184,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -207,7 +207,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "afar-sagol-geromic",
@@ -231,7 +231,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "aha-career-development-award",
@@ -513,8 +513,8 @@
   "n": "BD² Discovery Research Grants (Cycle 5)",
   "f": "Breakthrough Discoveries for thriving with Bipolar Disorder (BD²)",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-20",
+  "s": "watch",
+  "d": null,
   "dt": "2-page letter of intent due Nov 20, 2026, 11:59 pm PT; full-proposal invitations Dec 18, 2026; invited full proposals due Feb 19, 2027",
   "a": "Up to $1.25M per year for 4 years (up to $5M per team, indirects included and capped at 15%)",
   "e": "Teams of 3-5 PIs with independent faculty posts at non-profit academic or research institutions worldwide; at least one early-career PI and at least two disciplines. Projects must test a hypothesis about a biological mechanism that causes a feature of bipolar disorder; observational and treatment-efficacy studies are not the focus. Open-science requirements apply.",
@@ -775,8 +775,8 @@
   "n": "Mitigating Stress-related Cell Loss in Islet Replacement Therapy",
   "f": "Breakthrough T1D",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-19",
+  "s": "watch",
+  "d": null,
   "dt": "Letter of intent due Nov 19, 2026",
   "a": "not listed",
   "e": "Targeted call on protecting transplanted islet or stem-cell-derived beta cells from stress-induced loss.",
@@ -1571,7 +1571,7 @@
   "nom": false,
   "unv": "2027 LOI date not yet posted",
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -2005,8 +2005,8 @@
   "n": "Keystone Symposia Scholarships",
   "f": "Keystone Symposia",
   "c": "Training & travel",
-  "s": "open",
-  "d": "2026-11-17",
+  "s": "watch",
+  "d": null,
   "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Nov 17, 2026 (Transposable Elements), Nov 18 (Myeloid Cells), Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
   "a": "Up to $1,500 (reimbursed)",
   "e": "For grad students and postdocs within 8 years of a PhD/MD/DVM who attend in person and present a poster. Requires a paid abstract and a mentor letter. One award per meeting year.",
@@ -2028,8 +2028,8 @@
   "n": "Keystone Symposia UR Trainee Scholarships",
   "f": "Keystone Symposia",
   "c": "Training & travel",
-  "s": "open",
-  "d": "2026-11-17",
+  "s": "watch",
+  "d": null,
   "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Nov 17, Nov 18, Dec 8, Dec 17, 2026; Feb 23, 2027)",
   "a": "Up to $1,200 (reimbursed)",
   "e": "For grad students and postdocs (within 8 years of degree) from underrepresented groups, with disabilities, or from disadvantaged backgrounds. Must present a poster in person. US citizens or permanent residents.",
@@ -2096,8 +2096,8 @@
   "n": "LEO Foundation Research Grants (international call)",
   "f": "LEO Foundation",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-23",
+  "s": "watch",
+  "d": null,
   "dt": "International call closes Nov 23, 2026, 16:00 CET; a separate Europe-only call follows Jul 30, 2027",
   "a": "not listed",
   "e": "Open to researchers worldwide working on mechanisms or clinical problems of skin disease. Skin cancer research and projects involving companies are not funded; overhead capped at 5%.",
@@ -2835,7 +2835,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-175/176 expire May 8, 2027.",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-175/176 to Nov 13, 2027, adding new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12).",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Mentored research-doctorate scientists (often junior faculty or senior postdocs) building independence; only some institutes participate, each with its own rules.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -2850,7 +2850,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "nih-k08-k23-parent",
@@ -2859,7 +2859,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. Parent NOFOs PA-24-181/182 (K08) and PA-24-184/185 (K23) expire May 8, 2027. At least 75% effort required.",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-181/182 (K08) and PA-24-184/185 (K23) to Nov 13, 2027, adding new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12). At least 75% effort required.",
   "a": "Salary plus research support for 3-5 years; amounts set by each institute",
   "e": "Clinician-scientists with a clinical doctorate (MD, DO, DDS, etc.): K08 covers lab/translational research, K23 patient-oriented research. Requires a mentor and protected research effort.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -2875,7 +2875,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "nih-k99-r00",
@@ -2884,7 +2884,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027 (last cycle before PA-24-193/PA-24-194 expire May 8, 2027). NCI uses its own K99 (PAR-25-135).",
+  "dt": "Next new applications Feb 12, 2027; resubmissions Mar 12, 2027. NOT-OD-27-008 extended PA-24-193/PA-24-194 to Nov 13, 2027 and added new-application dates Jun 12 and Oct 12, 2027 (resubmissions Jul 12 and Nov 12). NCI uses its own K99 (PAR-25-135).",
   "a": "K99 up to 2 years mentored; R00 up to 3 years at up to $249,000 total costs/yr",
   "e": "Postdocs with no more than 4 years of postdoctoral experience at the due date; no citizenship requirement. NCI left the parent K99 in 2025 and runs its own version. NIH gave temporary eligibility extensions after the 2025 funding lapse (NOT-OD-26-021).",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html",
@@ -2898,15 +2898,15 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-11-30"
  },
  {
   "id": "nih-loan-repayment",
   "n": "NIH Extramural Loan Repayment Programs (LRP)",
   "f": "National Institutes of Health",
   "c": "Career award",
-  "s": "open",
-  "d": "2026-11-19",
+  "s": "watch",
+  "d": null,
   "dt": "FY2027 cycle opened Sep 1, 2026; closes Nov 19, 2026.",
   "a": "Up to $100,000 of educational debt repaid for a 2-year research commitment",
   "e": "Researchers doing NIH-mission research at least 20 hrs/week at a nonprofit or government institution. FY2027 has three subcategories: Clinical (L30), Pediatric (L40), FOCUS (L70).",
@@ -3399,7 +3399,7 @@
   "f": "David and Lucile Packard Foundation",
   "c": "Career award",
   "s": "watch",
-  "dt": "2027 guidelines expected around mid-Dec 2026; the usual cycle has institutional nominations due Mar 15 and materials Apr 20",
+  "dt": "2027 guidelines not yet posted; Packard's timeline posts guidelines around Dec 16, with institutional nominations due Mar 15 and materials Apr 20",
   "a": "$875,000 over 5 years",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
@@ -3418,7 +3418,7 @@
   },
   "unv": "2027 dates not posted; whether Yale is invited in 2027 not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "d": null
  },
  {
@@ -3476,8 +3476,8 @@
   "n": "P.E.O. Scholar Awards",
   "f": "P.E.O. Sisterhood",
   "c": "Graduate fellowship",
-  "s": "open",
-  "d": "2026-11-20",
+  "s": "watch",
+  "d": null,
   "dt": "A local P.E.O. chapter must nominate between Aug 20 and Nov 20, 2026; the nominee then has 45 days to apply",
   "a": "Partial support for study and research (amount not listed)",
   "e": "For women in doctoral programs at US or Canadian institutions who are within about 2 years of finishing, with at least one full year left. US or Canadian citizens or permanent residents. A local P.E.O. chapter must sponsor the nomination.",
@@ -4337,8 +4337,8 @@
   "n": "Colton Center for Autoimmunity Pilot Awards",
   "f": "Colton Center for Autoimmunity at Yale",
   "c": "Translational / startup",
-  "s": "open",
-  "d": "2026-11-19",
+  "s": "watch",
+  "d": null,
   "dt": "Apply via InfoReady by Nov 19, 2026, 11:59 PM; awards announced May 1, 2027; funding starts Jul 1, 2027",
   "a": "$50,000–$100,000 for 1 year, competitively renewable through year 3",
   "e": "Open to all Yale faculty, ladder and non-ladder research track, and multi-PI teams are welcome. Postdocs apply through a supervising faculty member. Projects need a long-term translational goal (therapeutics, diagnostics, tolerogenic vaccines, platforms, mechanisms) in autoimmune or allergic disease.",

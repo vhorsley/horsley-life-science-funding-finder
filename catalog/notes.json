@@ -75,6 +75,10 @@
   },
   "changes": [
     {
+      "b": "NIH parent K awards extended",
+      "t": "Parent K NOFOs (K99/R00, K01, K02, K08, K23, K24, K25) now expire Nov 13, 2027 instead of May 8, adding June 12 and Oct 12, 2027 new-application dates (NOT-OD-27-008). NIH plans to consolidate K programs into new combined parents later (NOT-OD-26-098)."
+    },
+    {
       "b": "NIH application cap",
       "t": "Each PI can have at most six NIH applications counted per calendar year (NOT-OD-25-132)."
     },
