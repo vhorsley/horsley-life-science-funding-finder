@@ -18,7 +18,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -530,9 +530,9 @@
   "n": "Glenn Foundation for Medical Research Postdoctoral Fellowships in Aging Research",
   "f": "American Federation for Aging Research / Glenn Foundation for Medical Research",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Next LOI expected late Jan 2027 (last LOI Jan 27, 2026; full application late June)",
+  "s": "open",
+  "d": "2027-01-27",
+  "dt": "Letter of intent due Jan 27, 2027; full application by invitation later in 2027",
   "a": "$80,000 for 1 year",
   "e": "Postdocs (MD/PhD) studying biology of aging; more than 5 years of postdoc training needs justification.",
   "u": "https://www.afar.org/grants/glenn-postdoc",
@@ -544,9 +544,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
-  "added": "2026-11-05",
-  "unv": "2027 LOI date not yet posted"
+  "checked": "2026-12-07",
+  "added": "2026-11-05"
  },
  {
   "id": "pew-latin-american-fellows",
@@ -646,7 +645,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05",
   "unv": "Fellowship-specific amount not listed"
  },
@@ -701,7 +700,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -779,7 +778,35 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
+ },
+ {
+  "id": "ada-scholars",
+  "n": "ADA Scholars",
+  "f": "American Diabetes Association",
+  "c": "Training & travel",
+  "s": "open",
+  "d": "2027-03-19",
+  "dt": "2027 cohort: applications opened Dec 1, 2026; due Mar 19, 2027; notification April 2027",
+  "a": "Scholarship to attend the 2027 Scientific Sessions, one-year ADA membership and a mentoring program (cohort runs Apr-Dec 2027)",
+  "e": "Early-career diabetes clinicians and researchers: residents in ACGME programs, endocrinology/diabetes fellows (current or within 2 years), or clinicians and scientists within 2 years of finishing a fellowship or postdoc.",
+  "u": "https://professional.diabetes.org/research-grants/current-funding-opportunities-ada-scholars",
+  "fields": [
+   "metab"
+  ],
+  "t": [
+   "diabetes"
+  ],
+  "stages": [
+   "pd",
+   "tt"
+  ],
+  "us": false,
+  "nom": false,
+  "cd": true,
+  "unv": "Scholarship dollar amount and citizenship rules not stated.",
+  "added": "2026-12-07",
+  "checked": "2026-12-07"
  }
 ]

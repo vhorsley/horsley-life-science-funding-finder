@@ -309,7 +309,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -331,7 +331,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -353,7 +353,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -375,7 +375,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -385,7 +385,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2026-11-19",
-  "dt": "FY2027 cycle closed Nov 19, 2026; FY2028 dates not posted (past cycles opened around Sep 1)",
+  "dt": "FY2027 cycle (opened Sep 1) closed Nov 19, 2026; FY2028 dates not posted. Now includes a new FOCUS (L70) category alongside Clinical (L30) and Pediatric (L40)",
   "a": "Up to $100,000 of educational debt repaid for a 2-year research commitment",
   "e": "Researchers doing NIH-mission research at least 20 hrs/week at a nonprofit or government institution. FY2027 has three subcategories: Clinical (L30), Pediatric (L40), FOCUS (L70).",
   "u": "https://grants.nih.gov/news-events/nih-extramural-nexus-news/2026/09/fy27-nih-extramural-loan-repayment-program-now-accepting-applications",
@@ -400,7 +400,7 @@
   "us": true,
   "nom": false,
   "unv": "Citizenship/PR rule and debt threshold not shown on the announcement; US-only flag is the long-standing LRP rule.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -427,7 +427,7 @@
   "us": false,
   "nom": false,
   "unv": "Award caps in PA-27-100 vary by institute and are typical rather than hard limits; the reported limit of 9 submissions per company per year is not in the NOFO.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {

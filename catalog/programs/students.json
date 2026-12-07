@@ -115,7 +115,7 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -206,7 +206,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -332,8 +332,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-12-08",
-  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Dec 8 (RNA Regulation), Dec 17 (Epigenetics), Feb 23, 2027 (Whistler meeting)",
+  "d": "2026-12-09",
+  "dt": "Each meeting has its own scholarship deadline (11:59 PM MT), e.g. Dec 9 (DNA Replication), Dec 16 (Computational Design of Biomolecules), Dec 17, 2026 (Epigenetics), Jan 19, 2027 (Vaccinology)",
   "a": "Up to $1,500 (reimbursed)",
   "e": "For grad students and postdocs within 8 years of a PhD/MD/DVM who attend in person and present a poster. Requires a paid abstract and a mentor letter. One award per meeting year.",
   "u": "https://www.keystonesymposia.org/financial-aid/scholarships",
@@ -346,9 +346,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
-  "added": "2026-11-05",
-  "unv": "Per-meeting dates from the Nov 16 check; Keystone's page could not be reloaded on Nov 30."
+  "checked": "2026-12-07",
+  "added": "2026-11-05"
  },
  {
   "id": "keystone-ur-trainee-scholarships",
@@ -356,8 +355,8 @@
   "f": "Keystone Symposia",
   "c": "Training & travel",
   "s": "open",
-  "d": "2026-12-08",
-  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Dec 8, Dec 17, 2026; Feb 23, 2027)",
+  "d": "2026-12-09",
+  "dt": "Apply by the scholarship deadline of the meeting you want to attend (e.g. Dec 9, Dec 16, Dec 17, 2026; Jan 19, 2027)",
   "a": "Up to $1,200 (reimbursed)",
   "e": "For grad students and postdocs (within 8 years of degree) from underrepresented groups, with disabilities, or from disadvantaged backgrounds. Must present a poster in person. US citizens or permanent residents.",
   "u": "https://keystonesymposia.org/financial-aid/URTS",
@@ -370,9 +369,9 @@
   ],
   "us": true,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05",
-  "unv": "Per-meeting dates from the Nov 16 check; Keystone's page could not be reloaded on Nov 30."
+  "unv": "Meeting dates checked on Keystone's meeting pages on Dec 7; the UR scholarship page itself was not reloaded."
  },
  {
   "id": "ascb-cell-bio-travel-grants",
@@ -473,8 +472,8 @@
   "s": "open",
   "d": "2026-12-17",
   "dt": "Applications open Nov 10, 2026 and close Dec 17, 2026, 5 PM ET; program runs Jun 14-Aug 12, 2027",
-  "a": "not listed",
-  "e": "New HHMI competition for rising undergraduate juniors and seniors.",
+  "a": "$15,000 stipend at an HHMI host lab, or $12,000 plus housing at Janelia",
+  "e": "Summer research program for rising undergraduate juniors and seniors with at least 2 years of coursework by Jun 14, 2027 and no bachelor's degree by Sep 1, 2027.",
   "u": "https://www.hhmi.org/programs/cech-fellows",
   "fields": [
    "all"
@@ -484,7 +483,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {

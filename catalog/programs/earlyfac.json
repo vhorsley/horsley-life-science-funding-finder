@@ -150,7 +150,7 @@
   "s": "watch",
   "d": null,
   "dt": "2027 guidelines not yet posted; Packard's timeline posts guidelines around Dec 16, with institutional nominations due Mar 15 and materials Apr 20",
-  "a": "$875,000 over 5 years",
+  "a": "$1,017,000 over 5 years (from the 2027 class)",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
   "fields": [
@@ -167,7 +167,7 @@
    "u": "https://research-support.yale.edu/office-of-sponsored-projects/funding/limited-submissions"
   },
   "unv": "2027 dates not posted; whether Yale is invited in 2027 not confirmed.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -175,9 +175,9 @@
   "n": "Damon Runyon-Rachleff Innovation Award",
   "f": "Damon Runyon Cancer Research Foundation",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "Last deadline was July 1, 2026; next deadline not posted",
+  "s": "open",
+  "d": "2027-07-01",
+  "dt": "Next deadline Jul 1, 2027, 4:00 pm ET",
   "a": "$400,000 over 2 years; select awardees can get up to 2 more years (up to $800,000)",
   "e": "Tenure-track assistant professors in the first five years of their first tenure-track post (cut-off July 1, 2021 for the 2026 round), plus some senior clinical fellows and distinguished fellows. Non-US citizens at US institutions eligible. Must commit 80% of time to research; no institutional nomination needed.",
   "u": "https://www.damonrunyon.org/for-scientists/application-guidelines/innovation",
@@ -190,8 +190,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "2027 deadline not posted.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -201,7 +200,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-01-19",
-  "dt": "Applications due Jan 19, 2027, 4:00 pm ET",
+  "dt": "Applications due Jan 19, 2027, 4:00 pm ET; Damon Runyon has reinstated institutional nominations, so Yale internal deadlines apply",
   "a": "$600,000 over 3 years; plus up to $100,000 toward medical school debt",
   "e": "Physician-scientists (MD/DO/MD-PhD) in an independent assistant professor post, within four years of faculty appointment, licensed and board-eligible in the US, without R01-equivalent funding, with 80% research effort and a mentor. Only invited institutions may apply, up to three nominations each.",
   "u": "https://www.damonrunyon.org/for-scientists/application-guidelines/clinical-investigator",
@@ -221,7 +220,7 @@
    "u": "https://medicine.yale.edu/cancer/research/funding-opportunities/"
   },
   "unv": "Whether Yale is on the invited-institution list was not checked; the page's eligibility cut-off date (July 1, 2023) may not be updated for the 2027 deadline.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -476,7 +475,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -500,7 +499,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -552,7 +551,7 @@
   "us": false,
   "nom": false,
   "unv": "2027 deadline not posted.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -562,7 +561,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Most recent deadline has passed; next not posted",
+  "dt": "2027 cycle has closed; 2028 call not posted",
   "a": "$300,000 over 2 years",
   "e": "Early-career and established investigators who are new to lupus research.",
   "u": "https://www.lupusresearch.org/for-researchers/funding-opportunities/",
@@ -579,8 +578,7 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Page labels the deadline as '2027 deadline has passed', which may be a labeling error; next date not posted.",
-  "checked": "2026-11-16",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
