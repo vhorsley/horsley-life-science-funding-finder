@@ -571,12 +571,12 @@
   "n": "Yale AI Seed Grants",
   "f": "Yale Office of the Provost (AI initiatives)",
   "c": "Pilot / seed",
-  "s": "watch",
-  "d": null,
-  "dt": "The 2026 round closed Feb 6, 2026; no 2027 call posted as of Nov 30, 2026",
-  "a": "Research projects up to $100,000; workshops up to $20,000",
+  "s": "open",
+  "d": "2027-01-27",
+  "dt": "2027 round open: proposals due Jan 27, 2027, 11:59 PM; info sessions Dec 16 and Jan 12",
+  "a": "Research projects up to $100,000; workshops up to $20,000; up to two $10,000 \"Yale and the World\" supplements",
   "e": "For interdisciplinary teams of 2 or more faculty from at least 2 Yale departments, led by a full-time faculty or staff member eligible to be PI. Each PI may lead one proposal.",
-  "u": "https://ai.yale.edu/opportunities/ai-seed-grants-2026",
+  "u": "https://ai.yale.edu/ai-seed-grants-2027",
   "fields": [
    "comp",
    "all"
@@ -587,7 +587,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -597,7 +597,7 @@
   "c": "Pilot / seed",
   "s": "open",
   "d": "2027-01-29",
-  "dt": "2027-28 cycle: applications open Nov 30, 2026; proposals due Jan 29, 2027",
+  "dt": "2027-28 cycle: proposals due Jan 29, 2027, 11:59 PM ET",
   "a": "Initiation up to $25,000; Exploration up to $100,000; Constellation up to $250,000",
   "e": "For interdisciplinary Yale teams working on climate change, biodiversity and ecosystems, and communities. Health links are possible (e.g. climate and pregnancy outcomes). Best fit for ecology and environmental health.",
   "u": "https://planetarysolutions.yale.edu/programs/yps-grant-program",
@@ -610,7 +610,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -637,7 +637,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {

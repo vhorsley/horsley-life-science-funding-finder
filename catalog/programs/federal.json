@@ -20,7 +20,7 @@
   "us": false,
   "nom": false,
   "unv": "Budget wording general; the >$500K direct-cost prior-approval rule was not re-checked this session.",
-  "checked": "2026-11-05",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -93,7 +93,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -121,7 +121,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -154,7 +154,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "FY2027 call (RFA-RM-27-002) closed Aug 17, 2026. A FY2028 forecast (RFA-RM-28-002) estimates a due date around Aug 19, 2027.",
+  "dt": "FY2027 call (RFA-RM-27-002) closed Aug 17, 2026. NIH lists a FY2028 forecast (RFA-RM-28-002) with applications estimated due Aug 19, 2027.",
   "a": "Reported as $1.5M direct costs over 5 years",
   "e": "Exceptionally creative NIH Early Stage Investigators at US institutions.",
   "u": "https://www.grants.nih.gov/funding/activity-codes/DP2",
@@ -166,8 +166,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "FY2028 date and award size come from a grants.gov forecast relayed by a secondary site, not the official RFA; award amount not confirmed on an NIH page.",
-  "checked": "2026-11-05",
+  "unv": "Award amount not confirmed on an NIH page.",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {

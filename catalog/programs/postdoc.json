@@ -51,7 +51,7 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2027-02-01",
-  "dt": "Application due Feb 1, 2027, 3 PM EST; decisions mid-May 2027; start July 1, 2027",
+  "dt": "Application due Feb 1, 2027, 3 PM EST; decisions mid-May 2027; PhD must be conferred before starting, by July 1, 2027",
   "a": "not listed on dates page (3-year fellowship)",
   "e": "PhD conferred no earlier than Feb 1, 2025 (within 24 months of deadline); candidates may apply before the degree. Any citizenship, but non-US citizens must be sponsored by a US institution. Cancer biology and basic biomedical research.",
   "u": "https://www.jccfund.org/eligibilty-criteria/important-dates-and-documents/",
@@ -68,7 +68,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-14",
   "added": "2026-11-05",
   "unv": "Stipend amount not shown on the pages checked"
  },
@@ -335,7 +335,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-16",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -382,7 +382,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-30",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -681,9 +681,9 @@
   "n": "Scleroderma Research Foundation Postdoctoral Fellowship",
   "f": "Scleroderma Research Foundation",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "2027 call expected late 2026 or early 2027 (2026 deadline was Mar 31, 2026)",
+  "s": "open",
+  "d": "2027-03-02",
+  "dt": "2027 cycle open: two-year fellowship applications due Mar 2, 2027",
   "a": "2-year fellowship (amount not listed)",
   "e": "MD or PhD from a US (or equivalent) school; sponsor letter on scleroderma research commitment.",
   "u": "https://srfcure.org/research/apply-for-a-grant/",
@@ -700,7 +700,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
@@ -778,7 +778,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "added": "2026-11-05"
  },
  {
