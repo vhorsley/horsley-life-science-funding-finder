@@ -549,7 +549,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2027-02-09",
-  "dt": "Application via the Yale fellowship portal by Feb 9, 2027, 7 PM",
+  "dt": "Application open (since Dec 7, 2026); due Feb 9, 2027, 7 PM ET. Notifications March 2027; program runs Jun 1 to Aug 6, 2027.",
   "a": "Stipend; amount not listed",
   "e": "For Yale undergraduates (first-years through non-graduating seniors) with at least two terms completed and a GPA of 3.0 or higher who are interested in interdisciplinary neuroscience research. Applicants must show a commitment to diversity in academia.",
   "u": "https://wti.yale.edu/initiatives/undergraduate",
@@ -562,9 +562,8 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
-  "added": "2026-11-05",
-  "unv": "Page lists the Feb 9, 2027 deadline but showed the application as not yet open"
+  "checked": "2026-12-28",
+  "added": "2026-11-05"
  },
  {
   "id": "yale-ai-seed-grants",
@@ -686,7 +685,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-28",
   "added": "2026-11-05",
   "unv": "Page lists round dates without years; Feb 1, 2027 assumes the standing schedule"
  },

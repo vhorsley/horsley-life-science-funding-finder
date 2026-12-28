@@ -147,7 +147,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "FY26 cycle closed; no FY27 announcements posted as of Nov 30, 2026 (FY27 depends on appropriations)",
+  "dt": "FY26 cycle closed; no FY27 announcements posted as of Dec 28, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -164,7 +164,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "added": "2026-11-05"
  },
  {
@@ -188,7 +188,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "added": "2026-11-05"
  },
  {
@@ -216,7 +216,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "added": "2026-11-05"
  },
  {
@@ -466,7 +466,7 @@
   ],
   "us": true,
   "nom": true,
-  "checked": "2026-11-30",
+  "checked": "2026-12-28",
   "added": "2026-11-05"
  },
  {

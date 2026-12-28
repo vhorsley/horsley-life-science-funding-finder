@@ -161,7 +161,7 @@
    "diabetes"
   ],
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -198,7 +198,7 @@
   "f": "AFAR / Glenn Foundation for Medical Research",
   "c": "Research grant",
   "s": "watch",
-  "dt": "2026 cycle closed (LOI Feb 18, 2026); 2027 call not posted",
+  "dt": "2026 cycle closed (LOI Feb 18, 2026); 2027 call not posted as of Dec 28, 2026",
   "a": "$555,000 over 3 years (2 awards)",
   "e": "Full-time assistant professor or higher working on the basic biology of aging. Investigators new to aging research are welcome.",
   "u": "https://www.afar.org/funding-opportunities",
@@ -212,7 +212,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -235,7 +235,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-07"
+  "checked": "2026-12-28"
  },
  {
   "id": "afar-sagol-geromic",
@@ -927,7 +927,7 @@
    "lupus"
   ],
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -951,7 +951,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -960,7 +960,7 @@
   "f": "U.S. Department of Defense, CDMRP",
   "c": "Research grant",
   "s": "watch",
-  "dt": "FY26 cycle closed; no FY27 announcements posted as of Nov 30, 2026 (FY27 depends on appropriations)",
+  "dt": "FY26 cycle closed; no FY27 announcements posted as of Dec 28, 2026 (FY27 depends on appropriations)",
   "a": "Varies by mechanism; FY26 Discovery Award up to $385,000 over 2 years (FY26 program: $370M)",
   "e": "Investigators at any career level at eligible organizations worldwide, no citizenship limit. Must fit a congressionally named topic; FY26 topics included scleroderma, eczema, pulmonary fibrosis, sarcoidosis and other autoimmune conditions. Lupus and wound healing were not FY26 PRMRP topics.",
   "u": "https://cdmrp.health.mil/prmrp/default",
@@ -978,7 +978,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -1209,7 +1209,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-07",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -1598,7 +1598,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-12-07"
+  "checked": "2026-12-28"
  },
  {
   "id": "goldwater-scholarship",
@@ -1620,7 +1620,7 @@
   "us": true,
   "nom": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "gsa-delill-nasser-award",
@@ -2874,7 +2874,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-k08-k23-parent",
@@ -2899,7 +2899,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-k99-r00",
@@ -2922,7 +2922,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-loan-repayment",
@@ -2993,7 +2993,7 @@
   "nom": false,
   "unv": "Budget wording general; the >$500K direct-cost prior-approval rule was not re-checked this session.",
   "added": "2026-11-05",
-  "checked": "2026-12-14"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-r03-parent",
@@ -3016,7 +3016,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-r21-parent",
@@ -3039,7 +3039,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-16"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-sbir-sttr",
@@ -3423,9 +3423,10 @@
   "n": "Packard Fellowships for Science and Engineering",
   "f": "David and Lucile Packard Foundation",
   "c": "Career award",
-  "s": "watch",
-  "dt": "2027 guidelines not yet posted; Packard's timeline posts guidelines around Dec 16, with institutional nominations due Mar 15 and materials Apr 20",
-  "a": "$1,017,000 over 5 years (from the 2027 class)",
+  "s": "open",
+  "d": "2027-03-15",
+  "dt": "2027 guidelines posted: institutional nominations due Mar 15, 2027; nominee application and four reference letters due Apr 20, 2027, 5 pm PT; awards announced Oct 15, 2027. First faculty appointment must have begun between May 31, 2024 and May 31, 2027.",
+  "a": "$1,017,502 over 5 years (2027 class)",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
   "fields": [
@@ -3438,13 +3439,12 @@
   "nom": true,
   "yale": {
    "d": null,
-   "t": "Yale internal limited-submission competition via InfoReady, if Yale is among the invited universities.",
+   "t": "Yale is on the 2027 invited list; Yale picks its two nominees through an internal limited-submission competition (InfoReady).",
    "u": "https://research-support.yale.edu/office-of-sponsored-projects/funding/limited-submissions"
   },
-  "unv": "2027 dates not posted; whether Yale is invited in 2027 not confirmed.",
+  "unv": "Yale's internal limited-submission deadline for 2027 not confirmed.",
   "added": "2026-11-05",
-  "checked": "2026-12-14",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "pcf-challenge-awards",
@@ -3452,7 +3452,7 @@
   "f": "Prostate Cancer Foundation",
   "c": "Research grant",
   "s": "watch",
-  "dt": "2026 call closed Mar 16, 2026; next call not posted",
+  "dt": "2026 call closed Mar 16, 2026 (portal had opened Jan 12, 2026); 2027 call not posted as of Dec 28, 2026",
   "a": "not listed",
   "e": "Team-science projects on lethal prostate cancer from academic and community institutions worldwide.",
   "u": "https://www.pcf.org/our-work/open-rfas-rfps/",
@@ -3470,7 +3470,7 @@
    "prostate"
   ],
   "added": "2026-11-05",
-  "checked": "2026-12-14",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -4672,7 +4672,7 @@
   "nom": false,
   "unv": "Page lists round dates without years; Feb 1, 2027 assumes the standing schedule",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-12-28"
  },
  {
   "id": "yale-spore-skin-cancer-cep",
@@ -4786,7 +4786,7 @@
   "c": "Undergraduate program",
   "s": "open",
   "d": "2027-02-09",
-  "dt": "Application via the Yale fellowship portal by Feb 9, 2027, 7 PM",
+  "dt": "Application open (since Dec 7, 2026); due Feb 9, 2027, 7 PM ET. Notifications March 2027; program runs Jun 1 to Aug 6, 2027.",
   "a": "Stipend; amount not listed",
   "e": "For Yale undergraduates (first-years through non-graduating seniors) with at least two terms completed and a GPA of 3.0 or higher who are interested in interdisciplinary neuroscience research. Applicants must show a commitment to diversity in academia.",
   "u": "https://wti.yale.edu/initiatives/undergraduate",
@@ -4799,9 +4799,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Page lists the Feb 9, 2027 deadline but showed the application as not yet open",
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-12-28"
  },
  {
   "id": "yale-ycci-postdoc-translational",
